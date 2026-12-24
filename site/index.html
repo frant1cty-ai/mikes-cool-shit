@@ -1,0 +1,142 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Mike's Cool Shit</title>
+<meta name="claude:search" content="A Minnesota Vikings season tracker for Mike, with a second tab for Formula 1 news. It shows the next game with a countdown, every result with player lines, win or loss picks for the games left, NFC standings, team leaders, injuries and a searchable roster. The F1 tab has headlines, the championship tables and race winners. Purple and gold, with a longship drawing.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<meta name="theme-color" content="#1c0839"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Cool Shit">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#2a0f52;--deep:#1c0839;--up:#3d1a73;--line:#5d3a98;--ink:#fff;--soft:#d3c2ee;--gold:#ffc62f;--d:'Big Shoulders Display',Impact,sans-serif}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+[hidden]{display:none!important}
+.band{padding:clamp(30px,4vw,56px) max(16px,calc((100% - 1160px)/2))}.deep{background:var(--deep)}
+h1,h2,h3,p{margin:0}h1,h2,.big{font-family:var(--d);font-weight:900;line-height:1.02}h2{font-size:clamp(30px,5vw,42px);margin-bottom:6px}h3{font-size:16px}
+.sub{color:var(--soft);margin-bottom:20px;max-width:66ch}a{color:var(--gold)}
+header{position:sticky;top:0;z-index:5;background:var(--deep);display:flex;align-items:center;gap:8px;padding:8px max(16px,calc((100% - 1160px)/2))}
+header h1{font-size:26px;margin-right:auto}
+.tab,.pick button,.chip{min-height:44px;padding:0 16px;border:0;border-radius:8px;background:transparent;color:#fff;font:700 16px Figtree,sans-serif;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.tab[aria-current=page],.pick [aria-pressed=true],.chip[aria-pressed=true]{background:var(--gold);color:#240a48}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.hero{position:relative;overflow:hidden;background:#4f2683;min-height:min(620px,82vh);display:flex;align-items:flex-start}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}.hero>div{position:relative;width:100%;padding-bottom:300px}
+.hero .big{font-size:clamp(44px,8vw,84px)}.hero p{font-size:18px}
+.cd{display:flex;gap:22px;margin-top:16px}.cd b{display:block;font:900 clamp(38px,6vw,56px)/1 var(--d);color:var(--gold);font-variant-numeric:tabular-nums}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;background:var(--gold);color:#240a48;padding-block:20px}
+.facts b{display:block;font:900 clamp(34px,6vw,54px)/1 var(--d)}
+.g{border-top:1px solid var(--line)}.g summary,.g.next{display:grid;grid-template-columns:44px minmax(0,1.3fr) 92px minmax(0,1fr);gap:12px;align-items:center;padding:10px 0;min-height:60px}
+.g summary{cursor:pointer;list-style:none}.g summary::-webkit-details-marker{display:none}.g summary:hover{background:var(--up)}
+.g small,.soft{color:var(--soft);font-size:14px}.g small{display:block}.sc{font:900 26px/1 var(--d)}.sc i{font:700 14px Figtree;display:block;margin-top:3px}
+.win{color:var(--gold)}.mar{display:grid;grid-template-columns:1fr 1fr;height:20px;font-size:14px;font-weight:700;line-height:20px}
+.mar>span{position:relative}.mar>span+span{border-left:2px solid var(--soft)}.mar i{position:absolute;top:0;height:100%;font-style:normal}
+.mar .l i{right:0;background:#9d86c9}.mar .w i{left:0;background:var(--gold)}
+.more{padding:4px 0 16px 56px;display:grid;gap:4px}
+.g.next{grid-template-columns:44px minmax(0,1fr) auto}.pick{display:flex;gap:6px}.pick button{background:var(--up);padding:0 14px}
+.two{display:grid;gap:36px}.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{font-size:14px;color:var(--soft);font-weight:600}th,td{padding:10px 8px 10px 0;text-align:right;border-bottom:1px solid var(--line)}th:nth-child(2),td:nth-child(2),th:first-child,td:first-child{text-align:left}
+tr.me td{background:var(--gold);color:#240a48;font-weight:700}tr.me td:first-child{padding-left:8px}tr.cut td{border-bottom:3px solid var(--gold)}
+.lead{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:30px 40px}
+.p{display:grid;grid-template-columns:minmax(0,1fr) auto;padding:7px 0;align-items:baseline}.p b:last-child{font:900 24px/1 var(--d)}.p:nth-child(2) b:last-child{font-size:46px;color:var(--gold)}.p small{color:var(--soft);font-size:14px;display:block}
+.rk{display:grid;grid-template-columns:minmax(0,1fr) 60px 54px;gap:4px 12px;padding:9px 0;align-items:center}.rk>div{grid-column:1/-1;height:10px;background:var(--up)}.rk>div i{display:block;height:100%;background:var(--gold)}.rk span{text-align:right}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}input{min-height:44px;font:16px Figtree,sans-serif;padding:0 14px;border-radius:8px;border:1px solid var(--soft);background:var(--deep);color:#fff;flex:1 1 200px}.chip{background:var(--up)}
+.ros{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:0 28px;max-height:620px;overflow-y:auto}
+.ros div{display:grid;grid-template-columns:52px minmax(0,1fr);align-items:center;border-top:1px solid var(--line);padding:9px 0}.ros strong{font:900 32px/1 var(--d);color:var(--gold)}.ros small{display:block;color:var(--soft);font-size:14px}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px 36px}.news a{color:#fff;text-decoration:none;font:900 26px/1.1 var(--d);display:block;margin-bottom:6px}.news a:hover{color:var(--gold);text-decoration:underline}.news.lede article:first-child{grid-column:1/-1}.news.lede article:first-child a{font-size:clamp(32px,6vw,50px)}.news .soft{margin-top:6px}
+.tag{background:var(--gold);color:#240a48;font-weight:700;padding:1px 7px;border-radius:4px}
+footer{font-size:14px;color:var(--soft)}
+@media(min-width:900px){.two{grid-template-columns:1fr 1fr;gap:56px}.hero>div{padding-bottom:56px}}
+@media(max-width:899px){.hero{background:#35146b;min-height:0}.hero svg{top:auto;height:330px}.hero>div{padding-bottom:330px}}
+#ra td:nth-child(3){white-space:nowrap}
+@media(max-width:560px){.g summary{grid-template-columns:32px minmax(0,1fr) 72px 88px;gap:8px}.g.next{grid-template-columns:32px minmax(0,1fr) auto;gap:8px}.more{padding-left:40px}header h1{font-size:22px}.tab{padding:0 12px}.hero p{font-size:16px}}
+</style></head><body>
+<header><h1>Mike's Cool Shit</h1><a class="tab" href="#vikings">Vikings</a><a class="tab" href="#f1">F1</a></header>
+<main id="vikings">
+<section class="hero"><svg viewBox="0 0 1200 620" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#35146b"/><stop offset="1" stop-color="#8a4bc0"/></linearGradient><linearGradient id="sail" x2="1"><stop stop-color="#ffd65c"/><stop offset="1" stop-color="#eda51a"/></linearGradient><clipPath id="sc"><path d="M730 150Q860 178 1000 150Q1034 270 994 392Q860 366 736 392Q702 270 730 150Z"/></clipPath></defs>
+<path fill="url(#sky)" d="M0 0h1200v620H0z"/><circle cx="1050" cy="190" r="118" fill="#f3dcff" opacity=".28"/>
+<path fill="#6d38a5" d="M0 470Q150 380 280 440Q400 350 540 430Q700 360 830 440Q1000 370 1200 440V620H0z"/>
+<path fill="#4a1f80" d="M0 500Q300 470 600 498T1200 490V620H0z"/>
+<path d="M866 120V480" stroke="#2a0f52" stroke-width="12"/><path d="M716 150H1016" stroke="#2a0f52" stroke-width="10" stroke-linecap="round"/>
+<g clip-path="url(#sc)"><path fill="url(#sail)" d="M690 130h360v280H690z"/><path fill="#fff" d="M760 130h38v280h-38zM848 130h38v280h-38zM936 130h38v280h-38z"/><path fill="#7a3fb0" opacity=".22" d="M900 130Q970 260 900 410H1050V130z"/></g>
+<path fill="#ffc62f" d="M866 122V84Q900 100 934 86Q922 102 934 118Q900 126 866 114z"/>
+<path fill="#1c0839" d="M600 330Q566 322 566 352Q588 346 594 368Q604 442 662 494Q700 530 760 536H980Q1060 530 1100 470Q1130 424 1128 372Q1130 340 1152 342Q1148 316 1118 326Q1100 336 1098 374Q1080 440 1000 456Q860 474 720 452Q640 432 626 366Q622 336 600 330z"/>
+<path fill="none" stroke="#6d38a5" stroke-width="5" d="M650 462Q730 498 860 498T1080 462"/><circle cx="590" cy="341" r="4" fill="#ffc62f"/>
+<g id="sh"></g>
+<path fill="#32115f" d="M0 540Q75 512 150 540T300 540T450 540T600 540T750 540T900 540T1050 540T1200 540V620H0z"/><path fill="#1c0839" d="M0 582Q100 556 200 582T400 582T600 582T800 582T1000 582T1200 582V620H0z"/></svg>
+<div class="band"><p id="wk"></p><p class="big" id="opp">Loading the season</p><p id="when"></p><p id="line"></p><div class="cd" id="cd" role="timer"></div></div></section>
+<section class="band facts" id="facts"></section>
+<section class="band"><h2>The season so far</h2><p class="sub">Bars show the winning or losing margin. Tap a game for the top performers.</p><div id="played"></div></section>
+<section class="band deep"><h2 id="proj">Games left</h2><p class="sub">Pick each one to see where the record ends up. Your picks stay in this browser.</p><div id="left"></div></section>
+<section class="band two"><div><h2>NFC North</h2><p class="sub">Head-to-head results come first when teams are tied.</p><div class="tw" id="north"></div></div><div><h2>NFC playoff race</h2><p class="sub">Division winners take seeds 1 to 4. The top seven get in, above the gold line.</p><div class="tw" id="nfc"></div></div></section>
+<section class="band deep"><h2>Who's carrying the team</h2><p class="sub">Regular-season totals in games played for Minnesota.</p><div class="lead" id="lead"></div></section>
+<section class="band two"><div><h2>Where they rank in the NFL</h2><p class="sub">Out of 32 teams. A fuller bar is a better rank.</p><div id="ranks"></div></div><div><h2>Injuries</h2><p class="sub" id="injs"></p><div id="inj"></div></div></section>
+<section class="band deep"><h2>Vikings headlines</h2><p class="sub chk"></p><div class="news" id="vn"></div></section>
+<section class="band"><h2>Roster</h2><p class="sub" id="rc"></p><div class="tools"><input id="q" type="search" placeholder="Name, number, position or college" aria-label="Search the roster"><span class="tools" id="chips" style="margin:0"></span></div><div class="ros" id="ros" tabindex="0"></div></section>
+</main>
+<main id="f1" hidden>
+<section class="hero"><svg viewBox="0 0 1200 620" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<path fill="url(#sky)" d="M0 0h1200v620H0z"/><path fill="#5f2d99" d="M0 400Q300 340 620 390T1200 360V620H0z"/><path fill="#1c0839" d="M0 510H1200V620H0z"/><g id="kerb"></g>
+<ellipse cx="850" cy="520" rx="340" ry="13" fill="#0e031f"/>
+<path fill="#eda51a" d="M524 488L560 470Q660 440 742 432L770 404Q800 388 838 398L856 420Q880 372 916 366Q940 366 956 386L1080 440L1140 446V494H640z"/>
+<path fill="#ffc62f" d="M524 488L560 470Q660 440 742 432L856 432Q880 380 916 372Q936 372 950 390L1080 446H1140V462H700z"/>
+<path fill="#1c0839" d="M764 430Q776 408 800 404Q830 400 846 430z"/><circle cx="810" cy="406" r="19" fill="#fff"/><path fill="#4f2683" d="M792 402h24v10h-26z"/><path d="M752 428Q790 372 850 398" fill="none" stroke="#1c0839" stroke-width="8" stroke-linecap="round"/>
+<path fill="#1c0839" d="M1076 362H1172V378H1076zM1092 378h12l22 66h-14zM1150 378h14v72h-14zM496 490H600V502H496z"/><path fill="#fff" d="M880 456H1040L1020 474H870z"/><path fill="#1c0839" d="M690 494H1100V506H690z"/>
+<g id="wh"></g></svg>
+<div class="band"><p>Next race</p><p class="big" id="fr"></p><p id="fd"></p><div class="cd" id="fc"></div><p id="fn" class="soft" style="max-width:46ch;margin-top:12px"></p></div></section>
+<section class="band"><h2>F1 news</h2><p class="sub chk"></p><div class="news lede" id="fnw"></div></section>
+<section class="band deep two"><div><h2 id="dh">Drivers</h2><div class="tw" id="dr"></div></div><div><h2 id="th">Constructors</h2><div class="tw" id="te"></div></div></section>
+<section class="band"><h2>Race winners</h2><p class="sub">Every round of the season.</p><div class="tw" id="ra"></div></section>
+</main>
+<footer class="band deep"><p id="upd"></p><p>Game, player and roster data from nflverse. F1 results from f1db. Not affiliated with the NFL, the Vikings or Formula 1.</p></footer>
+<script>{
+const $=i=>document.getElementById(i),e=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),M=(a,f)=>a.map(f).join('');
+$('sh').innerHTML=M([690,755,820,885,950,1015],(x,i)=>`<circle cx="${x}" cy="${[466,476,481,481,476,466][i]}" r="25" fill="${i%2?'#fff':'#ffc62f'}"/><circle cx="${x}" cy="${[466,476,481,481,476,466][i]}" r="9" fill="#4f2683"/>`);
+$('kerb').innerHTML=M([...Array(20).keys()],i=>`<path fill="${i%2?'#fff':'#ffc62f'}" d="M${i*60} 566h60v14h-60z"/>`);
+$('wh').innerHTML=M([636,1058],x=>`<circle cx="${x}" cy="470" r="50" fill="#120424"/><circle cx="${x}" cy="470" r="41" fill="none" stroke="#fff" stroke-width="3"/><circle cx="${x}" cy="470" r="26" fill="#6d38a5"/><circle cx="${x}" cy="470" r="8" fill="#ffc62f"/>`);
+const tab=()=>{const f=location.hash==='#f1';$('vikings').hidden=f;$('f1').hidden=!f;document.querySelectorAll('.tab').forEach(a=>{const on=a.hash===(f?'#f1':'#vikings');on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});scrollTo(0,0)};
+addEventListener('hashchange',tab);tab();
+const day=(s,o={month:'short',day:'numeric'})=>{const[y,m,d]=s.split('-');return new Date(y,m-1,d).toLocaleDateString('en-US',o)};
+const local=(k,o)=>new Date(k).toLocaleString('en-US',o),ord=n=>n+(n%100>10&&n%100<14?'th':['th','st','nd','rd'][n%10]||'th');
+const RD={WC:'Wild card round',DIV:'Divisional round',CON:'NFC Championship',SB:'Super Bowl'},wk=g=>RD[g.type]||'Week '+g.wk,at=g=>g.neutral?'vs':g.home?'vs':'at';
+const units=(ms)=>[['days',Math.floor(ms/864e5)],['hours',Math.floor(ms/36e5)%24],['minutes',Math.floor(ms/6e4)%60]];
+const cd=u=>M(u,([l,n])=>`<span><b>${n}</b>${n===1?l.slice(0,-1):l}</span>`);
+const news=a=>M(a,n=>`<article><a href="${e(/^https:/.test(n.u)?n.u:'#')}" target="_blank" rel="noopener">${e(n.t)}</a><p>${e(n.s)}</p><p class="soft">${n.rumour?'<span class="tag">Unconfirmed</span> ':''}${e(n.o)}${n.d?', '+day(n.d):''}</p></article>`);
+const table=(h,rows)=>`<table><thead><tr>${M(h,x=>`<th>${x}</th>`)}</tr></thead><tbody>${M(rows,r=>`<tr class="${r.c||''}">${M(r.v,x=>`<td>${e(x)}</td>`)}</tr>`)}</tbody></table>`;
+let picks={};try{picks=JSON.parse(localStorage.getItem('vikPicks'))||{}}catch{}
+fetch('data.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(D=>{
+ const done=D.games.filter(g=>'us'in g),left=D.games.filter(g=>!('us'in g)),reg=left.filter(g=>g.type==='REG');
+ const tick=()=>{const now=Date.now(),g=left.find(g=>now<+new Date(g.kick)+4*36e5);
+  if(!g){$('wk').textContent=D.season+' season';$('opp').textContent=left.length?'Waiting on the score':'No game scheduled';$('when').textContent='The page shows it after the next data update.';$('line').textContent='';$('cd').innerHTML=''}
+  else{const ms=new Date(g.kick)-now;$('wk').textContent='Next up, '+wk(g);$('opp').textContent=(g.home||g.neutral?'':'At ')+g.nick+(g.home?' at home':'');
+   $('when').textContent=local(g.kick,{weekday:'long',month:'long',day:'numeric'})+(g.tbd?', time to be set':', '+local(g.kick,{hour:'numeric',minute:'2-digit',timeZoneName:'short'}))+(g.tv?' on '+g.tv:'');
+   $('line').textContent=`${g.nick} are ${g.orec}.${g.line?' '+g.line+' points.':''}`.replace('Even odds points','Even odds');$('cd').innerHTML=ms>0?cd(units(ms)):'<span><b>Kicked off</b>The score lands at the next update</span>'}
+  const F=D.news.f1next,[y,m,d]=F.date.split('-'),n=new Date;const dd=Math.round((new Date(y,m-1,d)-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);
+  $('fc').innerHTML=dd>0?cd([['days',dd]]):dd===0?'<span><b>Race day</b></span>':''};tick();setInterval(tick,20000);
+ const nd=D.north.findIndex(t=>t.t==='MIN')+1,pd=D.north[nd-1];
+ $('facts').innerHTML=M([[D.rec,'record'],[ord(D.seed),D.seed<8?'seed in the NFC, in the playoffs today':'in the NFC, outside the playoffs today'],[ord(nd),'in the NFC North']],([a,b])=>`<div><b>${a}</b>${b}</div>`);
+ const mx=Math.max(1,...done.map(g=>Math.abs(g.us-g.them)));
+ $('played').innerHTML=M([...done].reverse(),g=>{const m=g.us-g.them,b=`<i style="width:${Math.abs(m)/mx*100}%"></i>`;return `<details class="g"><summary><span class="soft">${RD[g.type]?g.type:g.wk}</span><span><strong>${at(g)} ${e(g.nick)}</strong><small>${local(g.kick,{month:'short',day:'numeric'})}</small></span><span class="sc ${m>0?'win':''}">${g.us}–${g.them}<i>${m>0?'Win':m<0?'Loss':'Tie'}${g.ot?', OT':''}</i></span><span class="mar" aria-hidden="true"><span class="l">${m<0?b:''}</span><span class="w">${m>0?b:''}</span></span></summary><div class="more"><span class="soft">${e(g.where)}${g.div?', division game':''}</span>${M(g.lead,l=>`<span><strong>${e(l[0])}</strong> ${e(l[1])}</span>`)}</div></details>`});
+ const drawLeft=()=>{$('left').innerHTML=M(left,g=>`<div class="g next"><span class="soft">${RD[g.type]?g.type:g.wk}</span><span><strong>${at(g)} ${e(g.nick)}</strong> <span class="soft">${g.orec}</span><small>${local(g.kick,{weekday:'short',month:'short',day:'numeric'})}${g.tbd?'':', '+local(g.kick,{hour:'numeric',minute:'2-digit'})}</small></span>${g.type==='REG'?`<span class="pick" role="group" aria-label="Pick against ${e(g.nick)}">${M(['Win','Loss'],w=>`<button id="${w}-${e(g.id)}" data-g="${e(g.id)}" data-w="${w}" aria-pressed="${picks[g.id]===w}">${w}</button>`)}</span>`:''}</div>`)||'<p>The regular season is complete.</p>';
+  const[w,l,t]=D.rec.split('-').map(Number),n=x=>reg.filter(g=>picks[g.id]===x).length,W=n('Win'),L=n('Loss');
+  $('proj').textContent=!reg.length?'Regular season complete':W+L?`${W+L===reg.length?'Your call: they finish':'With your picks so far:'} ${w+W}-${l+L}${t?'-'+t:''}`:`${reg.length} game${reg.length>1?'s':''} left to call`};
+ drawLeft();$('left').onclick=v=>{const b=v.target.closest('[data-g]');if(!b)return;const{g,w}=b.dataset;picks[g]===w?delete picks[g]:picks[g]=w;try{localStorage.setItem('vikPicks',JSON.stringify(picks))}catch{}drawLeft();$(b.id).focus()};
+ $('north').innerHTML=table(['','Team','Record','Division','Points +/−','Streak'],D.north.map((t,i)=>({c:t.t==='MIN'?'me':'',v:[i+1,t.name,t.rec,t.div,(t.pf>t.pa?'+':'')+(t.pf-t.pa),t.st]})));
+ $('nfc').innerHTML=table(['','Team','Record','Conference'],D.nfc.slice(0,11).map((t,i)=>({c:(t.t==='MIN'?'me ':'')+(i===6?'cut':''),v:[i+1,t.name,t.rec,t.conf]})));
+ $('lead').innerHTML=M(D.leaders,([h,a])=>`<div><h3>${h}</h3>${M(a,p=>`<div class="p"><span><b>${e(p.name)}</b><small>${e(p.pos)}, ${e(p.d)}</small></span><b>${p.v.toLocaleString()}</b></div>`)}</div>`);
+ $('ranks').innerHTML=M(D.ranks,r=>`<div class="rk"><strong>${r.l}</strong><span>${r.v}</span><span class="${r.r<6?'win':''}"><strong>${ord(r.r)}</strong></span><div><i style="width:${(33-r.r)/32*100}%"></i></div></div>`);
+ $('injs').textContent=`Week ${D.injWeek} report. It can run a day behind the team's own list.`;
+ $('inj').innerHTML=M(D.injuries,p=>`<div class="p g"><span><strong>${e(p.name)}</strong><small>${e(p.pos)}, ${e(p.inj||'not listed')}</small></span><span>${e(p.st||p.pr)}</span></div>`)||'<p>Nobody listed.</p>';
+ document.querySelectorAll('.chk').forEach(x=>x.textContent='Headlines gathered '+day(D.news.checked,{month:'long',day:'numeric'})+'. Tap one to read the full story.');
+ $('vn').innerHTML=news(D.news.vikings);$('fnw').innerHTML=news(D.news.f1);
+ let st='Active';const ros=()=>{const q=$('q').value.trim().toLowerCase(),r=D.roster.filter(p=>q?`${p.no} ${p.name} ${p.pos} ${p.col}`.toLowerCase().includes(q):p.st===st);
+  $('chips').innerHTML=M(['Active','Reserve','Practice squad'],s=>`<button class="chip" data-s="${s}" aria-pressed="${!q&&s===st}">${s}</button>`);$('rc').textContent=q?`${r.length} match${r.length===1?'':'es'} across every list`:`${r.length} players, ${st.toLowerCase()}`;
+  $('ros').innerHTML=M(r,p=>`<div><strong>${e(p.no||'–')}</strong><span><b>${e(p.name)}</b><small>${e(p.pos)}, ${Math.floor(p.ht/12)}'${p.ht%12}", ${e(p.wt)} lb${q?', '+p.st.toLowerCase():''}</small><small>${e(p.col)}, ${+p.exp?`${p.exp} yr${p.exp==1?'':'s'}`:'rookie'}</small></span></div>`)||'<p>No player matches that.</p>'};
+ $('q').oninput=ros;$('chips').onclick=v=>{const b=v.target.closest('[data-s]');if(b){st=b.dataset.s;$('q').value='';ros()}};ros();
+ const F=D.f1,N=D.news.f1next;$('fr').textContent=N.name;$('fd').textContent=day(N.date,{weekday:'long',month:'long',day:'numeric',year:'numeric'});$('fn').textContent=N.note;
+ const ch=a=>a.find(x=>x.champ);$('dh').textContent=ch(F.drivers)?`${ch(F.drivers).name} is ${F.year} champion`:F.year+' drivers';$('th').textContent=ch(F.teams)?`${ch(F.teams).name} took the ${F.year} team title`:F.year+' constructors';
+ $('dr').innerHTML=table(['','Driver','Team','Wins','Points'],F.drivers.map((d,i)=>({c:d.champ?'me':'',v:[i+1,d.name,d.team,d.wins,d.pts]})));$('te').innerHTML=table(['','Team','Wins','Points'],F.teams.map((d,i)=>({c:d.champ?'me':'',v:[i+1,d.name,d.wins,d.pts]})));
+ $('ra').innerHTML=table(['','Race','Date','Winner','Team'],F.races.map(r=>({v:[r.r,r.name.replace('Grand Prix','GP'),day(r.date),r.win||'–',r.team]})));
+ $('upd').textContent='Stats updated '+local(D.built,{weekday:'long',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'})+'.';
+}).catch(x=>{console.error(x);$('opp').textContent="The season data didn't load";$('when').textContent='Reload the page to try again.'});
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+const born=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&navigator.onLine&&Date.now()-born>18e5)location.reload()});
+}</script></body></html>
