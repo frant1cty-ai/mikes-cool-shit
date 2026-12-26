@@ -1,5 +1,5 @@
 {
-"built": "2026-12-25T18:41+00:00",
+"built": "2026-12-26T01:07+00:00",
 "season": 2026,
 "rec": "10-4",
 "seed": 6,
@@ -18,7 +18,7 @@
 "where": "U.S. Bank Stadium",
 "div": true,
 "tv": "",
-"orec": "8-6",
+"orec": "8-7",
 "us": 39,
 "them": 22,
 "ot": false,
@@ -55,7 +55,7 @@
 "where": "Soldier Field",
 "div": true,
 "tv": "",
-"orec": "11-3",
+"orec": "12-3",
 "us": 9,
 "them": 3,
 "ot": false,
@@ -277,7 +277,7 @@
 "where": "U.S. Bank Stadium",
 "div": false,
 "tv": "",
-"orec": "12-2",
+"orec": "13-2",
 "us": 6,
 "them": 23,
 "ot": false,
@@ -314,7 +314,7 @@
 "where": "Lambeau Field",
 "div": true,
 "tv": "",
-"orec": "8-6",
+"orec": "8-7",
 "us": 30,
 "them": 10,
 "ot": false,
@@ -570,19 +570,19 @@
 "where": "U.S. Bank Stadium",
 "div": true,
 "tv": "",
-"orec": "11-3"
+"orec": "12-3"
 }
 ],
 "north": [
 {
 "t": "CHI",
 "name": "Bears",
-"rec": "11-3",
-"pf": 385,
-"pa": 298,
-"conf": "7-2",
-"div": "1-2",
-"st": "L1",
+"rec": "12-3",
+"pf": 406,
+"pa": 317,
+"conf": "8-2",
+"div": "2-2",
+"st": "W1",
 "dv": "NFC North"
 },
 {
@@ -610,12 +610,12 @@
 {
 "t": "GB",
 "name": "Packers",
-"rec": "8-6",
-"pf": 337,
-"pa": 314,
-"conf": "5-5",
-"div": "1-3",
-"st": "W1",
+"rec": "8-7",
+"pf": 356,
+"pa": 335,
+"conf": "5-6",
+"div": "1-4",
+"st": "L1",
 "dv": "NFC North"
 }
 ],
@@ -634,12 +634,12 @@
 {
 "t": "CHI",
 "name": "Bears",
-"rec": "11-3",
-"pf": 385,
-"pa": 298,
-"conf": "7-2",
-"div": "1-2",
-"st": "L1",
+"rec": "12-3",
+"pf": 406,
+"pa": 317,
+"conf": "8-2",
+"div": "2-2",
+"st": "W1",
 "dv": "NFC North"
 },
 {
@@ -711,12 +711,12 @@
 {
 "t": "GB",
 "name": "Packers",
-"rec": "8-6",
-"pf": 337,
-"pa": 314,
-"conf": "5-5",
-"div": "1-3",
-"st": "W1",
+"rec": "8-7",
+"pf": 356,
+"pa": 335,
+"conf": "5-6",
+"div": "1-4",
+"st": "L1",
 "dv": "NFC North"
 },
 {
@@ -2365,7 +2365,7 @@
 ]
 },
 "news": {
-"checked": "2026-12-25",
+"checked": "2026-12-26",
 "vikings": [
 {
 "t": "How to Watch, Listen to & Stream Vikings vs. Commanders in 2026 Week 16 Game",
@@ -2440,6 +2440,13 @@
 "u": "https://www.motorsport.com/f1/news/guenther-steiner-puts-his-money-on-max-bull-over-mercedes-for-2027-after-red-bulls-post-horner-reset/10884295/"
 },
 {
+"t": "Antonelli voted 2026 Formula 1 Driver of the Year by RaceFans readers",
+"s": "New world champion Andrea Kimi Antonelli has ended Max Verstappen's five-year run as RaceFans readers' Driver of the Year.",
+"o": "RaceFans",
+"d": "2026-12-25",
+"u": "https://www.racefans.net/2026/12/25/antonelli-voted-2026-formula-1-driver-of-the-year-by-racefans-readers/"
+},
+{
 "t": "Our verdict on the best moment of F1 2026",
 "s": "We asked our team for their best moment of F1 2026. Here's what they said",
 "o": "The Race",
@@ -2452,13 +2459,6 @@
 "o": "The Race",
 "d": "2026-12-24",
 "u": "https://www.the-race.com/formula-1/what-finally-ended-second-red-bull-teams-historic-underachievement/"
-},
-{
-"t": "Every GP2/F2 champion ranked from worst to best",
-"s": "F2 has its latest champion in Alex Dunne but where does he rank among the 22 in GP2/F2's 22-year history?",
-"o": "The Race",
-"d": "2026-12-24",
-"u": "https://www.the-race.com/formula-1/every-gp2-f2-champion-ranked/"
 }
 ],
 "f1next": {
