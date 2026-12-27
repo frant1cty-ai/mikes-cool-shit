@@ -1,5 +1,5 @@
 {
-"built": "2026-12-27T05:38+00:00",
+"built": "2026-12-27T13:08+00:00",
 "season": 2026,
 "rec": "10-5",
 "seed": 6,
@@ -1090,28 +1090,6 @@
 "exp": "14"
 },
 {
-"no": "11",
-"name": "Carson Wentz",
-"pos": "QB",
-"st": "Active",
-"ht": "77",
-"wt": "237",
-"born": "1992-12-30",
-"col": "North Dakota State",
-"exp": "10"
-},
-{
-"no": "12",
-"name": "Max Brosmer",
-"pos": "QB",
-"st": "Active",
-"ht": "74",
-"wt": "218",
-"born": "2001-03-28",
-"col": "Minnesota; New Hampshire",
-"exp": "1"
-},
-{
 "no": "13",
 "name": "Tai Felton",
 "pos": "WR",
@@ -1156,17 +1134,6 @@
 "exp": "2"
 },
 {
-"no": "17",
-"name": "Kyle Van Noy",
-"pos": "OLB",
-"st": "Active",
-"ht": "75",
-"wt": "255",
-"born": "1991-03-26",
-"col": "BYU",
-"exp": "12"
-},
-{
 "no": "18",
 "name": "Justin Jefferson",
 "pos": "WR",
@@ -1209,17 +1176,6 @@
 "born": "1989-02-02",
 "col": "Notre Dame",
 "exp": "14"
-},
-{
-"no": "23",
-"name": "James Pierre",
-"pos": "CB",
-"st": "Active",
-"ht": "74",
-"wt": "185",
-"born": "1996-09-16",
-"col": "Florida Atlantic",
-"exp": "6"
 },
 {
 "no": "24",
@@ -1365,6 +1321,17 @@
 "exp": "7"
 },
 {
+"no": "52",
+"name": "Jihad Ward",
+"pos": "OLB",
+"st": "Active",
+"ht": "77",
+"wt": "287",
+"born": "1994-05-11",
+"col": "Illinois; Globe Institute",
+"exp": "10"
+},
+{
 "no": "55",
 "name": "Eric Wilson",
 "pos": "ILB",
@@ -1374,17 +1341,6 @@
 "born": "1994-09-26",
 "col": "Cincinnati; Northwestern",
 "exp": "9"
-},
-{
-"no": "56",
-"name": "Josh Ross",
-"pos": "ILB",
-"st": "Active",
-"ht": "72",
-"wt": "224",
-"born": "1999-10-31",
-"col": "Michigan",
-"exp": "4"
 },
 {
 "no": "60",
@@ -1484,17 +1440,6 @@
 "born": "2003-01-23",
 "col": "Northwestern",
 "exp": "0"
-},
-{
-"no": "82",
-"name": "Jeshaun Jones",
-"pos": "WR",
-"st": "Active",
-"ht": "73",
-"wt": "185",
-"born": "1999-12-22",
-"col": "Maryland",
-"exp": "2"
 },
 {
 "no": "83",
@@ -1770,28 +1715,6 @@
 "born": "2004-03-07",
 "col": "Kentucky",
 "exp": "0"
-},
-{
-"no": "52",
-"name": "Jihad Ward",
-"pos": "OLB",
-"st": "Practice squad",
-"ht": "77",
-"wt": "287",
-"born": "1994-05-11",
-"col": "Illinois; Globe Institute",
-"exp": "10"
-},
-{
-"no": "54",
-"name": "Kenny Dyson Jr.",
-"pos": "OLB",
-"st": "Practice squad",
-"ht": "75",
-"wt": "235",
-"born": "2001-06-27",
-"col": "Bryant",
-"exp": "2"
 },
 {
 "no": "57",
@@ -2388,6 +2311,27 @@
 "checked": "2026-12-27",
 "vikings": [
 {
+"t": "Vikings Offense Nears End Zone But Interception Seals Disappointing Loss",
+"s": "",
+"o": "Vikings.com",
+"d": "2026-12-27",
+"u": "https://www.vikings.com/news/offense-nears-end-zone-interception-seals-disappointing-loss"
+},
+{
+"t": "Vikings Defense Unable to Pry Football from Commanders",
+"s": "",
+"o": "Vikings.com",
+"d": "2026-12-27",
+"u": "https://www.vikings.com/news/defense-unable-to-pry-football-from-commanders-week-16"
+},
+{
+"t": "Vikings Week 16 Stock Market Report",
+"s": "The Minnesota Vikings lost to a 6-7-1 Washington Commanders team at home, eliminating themselves from contention for the division title and, after back-to-back losses at…",
+"o": "Daily Norseman",
+"d": "2026-12-27",
+"u": "https://www.dailynorseman.com/minnesota-vikings-analysis/103399/vikings-week-16-stock-market-report"
+},
+{
 "t": "Vikings vs. Commanders Week 16 Game Observations: Red Zone Turnovers Ruin Chances",
 "s": "",
 "o": "Vikings.com",
@@ -2395,42 +2339,56 @@
 "u": "https://www.vikings.com/news/commanders-week-16-game-observations-red-zone-turnovers-ruin-chances"
 },
 {
+"t": "Another Embarrassing Prime Time Failure Costs Vikings NFC North Chances",
+"s": "Once again, the Minnesota Vikings had an opportunity in prime time to wrap up a postseason berth and keep their fading chances of winning the NFC North alive. And, once…",
+"o": "Daily Norseman",
+"d": "2026-12-26",
+"u": "https://www.dailynorseman.com/minnesota-vikings-scores-results/103397/washington-commanders-minnesota-vikings-final-score-game-recap"
+},
+{
 "t": "NFC playoff picture: Where the Vikings rank in the standings after Saturday",
 "s": "The Minnesota Vikings couldn’t get it done against the Washington Commanders, but the Vikings are still on track for a postseason berth. It is looking more and more like…",
 "o": "Daily Norseman",
 "d": "2026-12-26",
 "u": "https://www.dailynorseman.com/minnesota-vikings-nfl-playoffs/103294/nfc-playoff-picture-vikings-rank-nfc-north-wild-card-standings-after-saturday"
-},
-{
-"t": "Justin Jefferson Hits 1,000 Receiving Yards for 7th Straight Season",
-"s": "",
-"o": "Vikings.com",
-"d": "2026-12-27",
-"u": "https://www.vikings.com/news/justin-jefferson-1000-yards-2026-nfl-season"
-},
-{
-"t": "Washington Commanders at Minnesota Vikings: Week 16 NFL Discussion",
-"s": "It’s nearly time for kickoff at U.S. Bank Stadium, ladies and gentlemen, as the Minnesota Vikings prepare to host the Washington Commanders in this Week 16 Saturday…",
-"o": "Daily Norseman",
-"d": "2026-12-26",
-"u": "https://www.dailynorseman.com/minnesota-vikings-discussion-chat-message-board/103345/washington-commanders-minnesota-vikings-week-16-nfl-discussion"
-},
-{
-"t": "Washington Commanders at Minnesota Vikings: Inactive Lists for Both Teams",
-"s": "We are counting down to tonight’s kickoff at U.S. Bank Stadium between the Washington Commanders and the Minnesota Vikings, and both teams have released their inactive…",
-"o": "Daily Norseman",
-"d": "2026-12-26",
-"u": "https://www.dailynorseman.com/minnesota-vikings-game-information/103392/washington-commanders-minnesota-vikings-inactive-lists"
-},
-{
-"t": "Week 14 Roundtable: Minnesota Vikings vs. New England Patriots",
-"s": "Hello everyone, and welcome to the Week 16 Minnesota Vikings roundtable here at Daily Norseman. The Vikes are coming off a tough loss to the Lions and now face the…",
-"o": "Daily Norseman",
-"d": "2026-12-26",
-"u": "https://www.dailynorseman.com/general/103384/week-14-roundtable-minnesota-vikings-vs-new-england-patriots"
 }
 ],
 "f1": [
+{
+"t": "This is how close Max Verstappen really came to retiring from F1 in 2026",
+"s": "When Max Verstappen announced his contract extension at Zandvoort, he immediately revealed that he had been closer to walking away from Formula 1 than to switching…",
+"o": "Motorsport.com",
+"d": "2026-12-27",
+"u": "https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/"
+},
+{
+"t": "Guenther Steiner urges F1 fans to manage expectations for 2030 V8 sound",
+"s": "Formula 1 fans expecting the piercing shriek of the late 2000s to roar back in 2030 should dial down the nostalgia, according to Guenther Steiner. Appearing on The Red…",
+"o": "Motorsport.com",
+"d": "2026-12-27",
+"u": "https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315/"
+},
+{
+"t": "The one aspect of F1's rule change that hasn't been as bad as feared",
+"s": "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock…",
+"o": "Motorsport.com",
+"d": "2026-12-27",
+"u": "https://www.motorsport.com/f1/news/the-one-aspect-of-f1s-rule-change-that-hasnt-been-as-bad-as-feared/10885033/"
+},
+{
+"t": "What's really behind Haas's multi-million dollar F1 problem",
+"s": "Haas had a big issue trusting its two F1 cars would behave the same. That was characterised as a parts inconsistency problem, but there was far more to it",
+"o": "The Race",
+"d": "2026-12-27",
+"u": "https://www.the-race.com/formula-1/whats-really-behind-haass-multi-million-dollar-f1-problem/"
+},
+{
+"t": "Which three drivers surprised our readers by beating their team mates in 2026?",
+"s": "RaceFans readers tipped which Formula 1 drivers would beat their team mates in 2026 - but they were surprised by results at three of the top teams.",
+"o": "RaceFans",
+"d": "2026-12-27",
+"u": "https://www.racefans.net/2026/12/27/which-three-drivers-surprised-our-readers-by-beating-their-team-mates-in-2026/"
+},
 {
 "t": "Bernie Collins credits Laurent Mekies with transforming Red Bull’s fortunes",
 "s": "Toto Wolff has just guided Mercedes back to a Formula 1 championship double, yet his name did not draw a single vote when Sky Sports F1 handed out its end-of-season…",
@@ -2439,46 +2397,11 @@
 "u": "https://www.motorsport.com/f1/news/bernie-collins-names-laurent-mekies-her-f1-team-principal-of-the-year/10884571/"
 },
 {
-"t": "Karun Chandhok identifies where Oscar Piastri’s McLaren title fight with Lando Norris broke open",
-"s": "13 points separated Oscar Piastri and Lando Norris at the end of 2025’s title fight. Twelve months later, that margin exploded to 84 points - and on the Sky Sports F1…",
-"o": "Motorsport.com",
-"d": "2026-12-26",
-"u": "https://www.motorsport.com/f1/news/oscar-piastri-was-a-long-way-off-lando-norris-on-sundays-in-2026-says-karun-chandhok/10884582/"
-},
-{
-"t": "Sergio Perez reveals scale of Cadillac F1's infrastructure shortcomings",
-"s": "For Sergio Perez, Cadillac’s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes. Something which might…",
-"o": "Motorsport.com",
-"d": "2026-12-26",
-"u": "https://www.motorsport.com/f1/news/sergio-perez-reveals-scale-of-cadillac-f1s-shortcomings/10885046/"
-},
-{
-"t": "“He wasn’t belittling them” – How Sebastian Vettel’s kindness to Renault inspired Daniel Ricciardo",
-"s": "When Daniel Ricciardo was promoted to Red Bull for the 2014 season, the team that had just claimed four consecutive drivers’ and constructors’ titles struggled in…",
-"o": "Motorsport.com",
-"d": "2026-12-26",
-"u": "https://www.motorsport.com/f1/news/he-wasnt-belittling-them-how-sebastian-vettels-kindness-to-renault-inspired-daniel-ricciardo/10883177/"
-},
-{
 "t": "Why Alonso's actually F1 2026's third-best driver",
 "s": "Among The Race's end-of-season F1 driver rankings submissions, one choice stood out. We asked Mark Hughes for his rationale for putting Fernando Alonso third",
 "o": "The Race",
 "d": "2026-12-26",
 "u": "https://www.the-race.com/formula-1/why-alonsos-actually-f1-2026s-third-best-driver/"
-},
-{
-"t": "Ferrari’s next team principal? Christian Horner’s autobiography “Drive” reviewed | Review",
-"s": "Does Christian Horner's autobiography reveal much about what his priorities would be if he took charge at Ferrari?",
-"o": "RaceFans",
-"d": "2026-12-26",
-"u": "https://www.racefans.net/2026/12/26/ferraris-next-team-principal-christian-horners-autobiography-drive-reviewed/"
-},
-{
-"t": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
-"s": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
-"o": "BBC Sport",
-"d": "2026-12-26",
-"u": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo"
 }
 ],
 "f1next": {
