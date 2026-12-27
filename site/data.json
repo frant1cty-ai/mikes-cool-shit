@@ -1,7 +1,7 @@
 {
-"built": "2026-12-26T21:45+00:00",
+"built": "2026-12-27T05:38+00:00",
 "season": 2026,
-"rec": "10-4",
+"rec": "10-5",
 "seed": 6,
 "games": [
 {
@@ -203,7 +203,7 @@
 "where": "U.S. Bank Stadium",
 "div": false,
 "tv": "",
-"orec": "4-10",
+"orec": "4-11",
 "us": 16,
 "them": 10,
 "ot": false,
@@ -536,8 +536,28 @@
 "where": "U.S. Bank Stadium",
 "div": false,
 "tv": "NFL Network",
-"orec": "6-7-1",
-"line": "Vikings favored by 7"
+"orec": "7-7-1",
+"us": 10,
+"them": 17,
+"ot": false,
+"lead": [
+[
+"Kirk Cousins",
+"27/36, 231 yds, 0 TD, 1 INT"
+],
+[
+"Aaron Jones",
+"13 carries, 71 yds, 0 TD"
+],
+[
+"Justin Jefferson",
+"6 catches, 59 yds, 0 TD"
+],
+[
+"Jalen Redmond",
+"1 sack"
+]
+]
 },
 {
 "id": "2026_17_MIN_NYJ",
@@ -554,7 +574,7 @@
 "div": false,
 "tv": "",
 "orec": "5-9",
-"line": "Vikings favored by 3.5"
+"line": "Vikings favored by 3"
 },
 {
 "id": "2026_18_CHI_MIN",
@@ -599,12 +619,12 @@
 {
 "t": "MIN",
 "name": "Vikings",
-"rec": "10-4",
-"pf": 278,
-"pa": 228,
-"conf": "7-3",
+"rec": "10-5",
+"pf": 288,
+"pa": 245,
+"conf": "7-4",
 "div": "3-2",
-"st": "L1",
+"st": "L2",
 "dv": "NFC North"
 },
 {
@@ -678,12 +698,12 @@
 {
 "t": "MIN",
 "name": "Vikings",
-"rec": "10-4",
-"pf": 278,
-"pa": 228,
-"conf": "7-3",
+"rec": "10-5",
+"pf": 288,
+"pa": 245,
+"conf": "7-4",
 "div": "3-2",
-"st": "L1",
+"st": "L2",
 "dv": "NFC North"
 },
 {
@@ -722,12 +742,12 @@
 {
 "t": "WAS",
 "name": "Commanders",
-"rec": "6-7-1",
-"pf": 308,
-"pa": 328,
-"conf": "4-5-1",
+"rec": "7-7-1",
+"pf": 325,
+"pa": 338,
+"conf": "5-5-1",
 "div": "2-2-1",
-"st": "L1",
+"st": "W1",
 "dv": "NFC East"
 },
 {
@@ -804,8 +824,8 @@
 {
 "name": "Kirk Cousins",
 "pos": "QB",
-"v": 1538,
-"d": "8 TD, 8 INT"
+"v": 1769,
+"d": "8 TD, 9 INT"
 },
 {
 "name": "Kyler Murray",
@@ -827,14 +847,14 @@
 {
 "name": "Aaron Jones",
 "pos": "RB",
-"v": 713,
-"d": "172 carries, 5 TD"
+"v": 784,
+"d": "185 carries, 5 TD"
 },
 {
 "name": "Jordan Mason",
 "pos": "RB",
-"v": 456,
-"d": "117 carries, 4 TD"
+"v": 508,
+"d": "127 carries, 4 TD"
 },
 {
 "name": "Kyler Murray",
@@ -850,20 +870,20 @@
 {
 "name": "Justin Jefferson",
 "pos": "WR",
-"v": 983,
-"d": "83 catches, 6 TD"
+"v": 1042,
+"d": "89 catches, 6 TD"
 },
 {
 "name": "T.J. Hockenson",
 "pos": "TE",
-"v": 604,
-"d": "61 catches, 5 TD"
+"v": 658,
+"d": "67 catches, 5 TD"
 },
 {
 "name": "Jordan Addison",
 "pos": "WR",
-"v": 449,
-"d": "33 catches, 2 TD"
+"v": 473,
+"d": "38 catches, 2 TD"
 }
 ]
 ],
@@ -873,19 +893,19 @@
 {
 "name": "Blake Cashman",
 "pos": "LB",
-"v": 103,
+"v": 116,
 "d": "solo and assisted"
 },
 {
 "name": "Josh Metellus",
 "pos": "SAF",
-"v": 87,
+"v": 92,
 "d": "solo and assisted"
 },
 {
 "name": "Eric Wilson",
 "pos": "LB",
-"v": 79,
+"v": 85,
 "d": "solo and assisted"
 }
 ]
@@ -902,14 +922,14 @@
 {
 "name": "Dallas Turner",
 "pos": "LB",
-"v": 8.5,
-"d": "39 tackles"
+"v": 9.5,
+"d": "41 tackles"
 },
 {
 "name": "Eric Wilson",
 "pos": "LB",
 "v": 6.5,
-"d": "79 tackles"
+"d": "85 tackles"
 }
 ]
 ],
@@ -920,7 +940,7 @@
 "name": "Byron Murphy",
 "pos": "CB",
 "v": 5,
-"d": "56 tackles"
+"d": "61 tackles"
 },
 {
 "name": "James Pierre",
@@ -932,7 +952,7 @@
 "name": "Harrison Smith",
 "pos": "FS",
 "v": 2,
-"d": "29 tackles"
+"d": "35 tackles"
 }
 ]
 ]
@@ -940,8 +960,8 @@
 "ranks": [
 {
 "l": "Points scored a game",
-"v": 19.9,
-"r": 25
+"v": 19.2,
+"r": 26
 },
 {
 "l": "Points allowed a game",
@@ -950,18 +970,18 @@
 },
 {
 "l": "Passing yards a game",
-"v": 214.6,
-"r": 27
+"v": 215.7,
+"r": 25
 },
 {
 "l": "Rushing yards a game",
-"v": 102.6,
+"v": 104.1,
 "r": 22
 },
 {
 "l": "Sacks",
-"v": 48.0,
-"r": 2
+"v": 52.0,
+"r": 1
 },
 {
 "l": "Interceptions",
@@ -2365,49 +2385,49 @@
 ]
 },
 "news": {
-"checked": "2026-12-26",
+"checked": "2026-12-27",
 "vikings": [
 {
-"t": "Vikings Elevate Outside Linebackers Jihad Ward & Kenny Dyson Jr. for Week 16 vs. Commanders",
+"t": "Vikings vs. Commanders Week 16 Game Observations: Red Zone Turnovers Ruin Chances",
 "s": "",
 "o": "Vikings.com",
-"d": "2026-12-26",
-"u": "https://www.vikings.com/news/jihad-ward-kenny-dyson-roster-elevation-week-16-commanders"
+"d": "2026-12-27",
+"u": "https://www.vikings.com/news/commanders-week-16-game-observations-red-zone-turnovers-ruin-chances"
 },
 {
-"t": "NFL Picks and Predictions, Week 16",
-"s": "Alrighty, ladies and gentlemen. We’ve got a Vikings game later today and a bunch of games that are already in the books for this Week 16, so it’s time for our group of…",
+"t": "NFC playoff picture: Where the Vikings rank in the standings after Saturday",
+"s": "The Minnesota Vikings couldn’t get it done against the Washington Commanders, but the Vikings are still on track for a postseason berth. It is looking more and more like…",
 "o": "Daily Norseman",
 "d": "2026-12-26",
-"u": "https://www.dailynorseman.com/minnesota-vikings-game-information/103374/nfl-picks-and-predictions-week-16"
+"u": "https://www.dailynorseman.com/minnesota-vikings-nfl-playoffs/103294/nfc-playoff-picture-vikings-rank-nfc-north-wild-card-standings-after-saturday"
 },
 {
-"t": "Washington Commanders at Minnesota Vikings: Game Time, Channel, Radio, Streaming and More",
-"s": "Happy Boxing Day (to those of you who observe), and welcome to another Minnesota Vikings game day! This evening, the purple will, once again, attempt to wrap up a…",
+"t": "Justin Jefferson Hits 1,000 Receiving Yards for 7th Straight Season",
+"s": "",
+"o": "Vikings.com",
+"d": "2026-12-27",
+"u": "https://www.vikings.com/news/justin-jefferson-1000-yards-2026-nfl-season"
+},
+{
+"t": "Washington Commanders at Minnesota Vikings: Week 16 NFL Discussion",
+"s": "It’s nearly time for kickoff at U.S. Bank Stadium, ladies and gentlemen, as the Minnesota Vikings prepare to host the Washington Commanders in this Week 16 Saturday…",
 "o": "Daily Norseman",
 "d": "2026-12-26",
-"u": "https://www.dailynorseman.com/minnesota-vikings-game-information/103341/washington-commanders-minnesota-vikings-game-time-channel-radio-streaming"
+"u": "https://www.dailynorseman.com/minnesota-vikings-discussion-chat-message-board/103345/washington-commanders-minnesota-vikings-week-16-nfl-discussion"
 },
 {
-"t": "Vikings playoff picture: How did Christmas shake up the NFC North standings?",
-"s": "The Vikings didn’t clinch a playoff spot on Christmas, but it’s pretty close with the Los Angeles Rams losing to the Seattle Seahawks. Minnesota has a commanding lead…",
+"t": "Washington Commanders at Minnesota Vikings: Inactive Lists for Both Teams",
+"s": "We are counting down to tonight’s kickoff at U.S. Bank Stadium between the Washington Commanders and the Minnesota Vikings, and both teams have released their inactive…",
 "o": "Daily Norseman",
-"d": "2026-12-25",
-"u": "https://www.dailynorseman.com/minnesota-vikings-nfl-playoffs/103289/vikings-playoff-picture-nfc-north-standings-christmas-packers-bears"
+"d": "2026-12-26",
+"u": "https://www.dailynorseman.com/minnesota-vikings-game-information/103392/washington-commanders-minnesota-vikings-inactive-lists"
 },
 {
-"t": "SB Nation Reacts Results: Confidence Drops After Vikings’ Latest Loss",
-"s": "It’s time for the results of our latest SB Nation Reacts poll, since our Minnesota Vikings take the field tomorrow, so let’s get you those results without any further…",
+"t": "Week 14 Roundtable: Minnesota Vikings vs. New England Patriots",
+"s": "Hello everyone, and welcome to the Week 16 Minnesota Vikings roundtable here at Daily Norseman. The Vikes are coming off a tough loss to the Lions and now face the…",
 "o": "Daily Norseman",
-"d": "2026-12-25",
-"u": "https://www.dailynorseman.com/minnesota-vikings-news/103362/sb-nation-reacts-results-confidence-drops-after-minnesota-vikings-latest-loss"
-},
-{
-"t": "NFL predictions: Vikings Prop Bets Against the Commanders",
-"s": "It’s getting closer to game time for the Minnesota Vikings, ladies and gentlemen, and that means it’s time for us to take a look at some of the prop bets that are being…",
-"o": "Daily Norseman",
-"d": "2026-12-25",
-"u": "https://www.dailynorseman.com/minnesota-vikings-odds/103200/vikings-vs-commanders-predictions-week-16-picks"
+"d": "2026-12-26",
+"u": "https://www.dailynorseman.com/general/103384/week-14-roundtable-minnesota-vikings-vs-new-england-patriots"
 }
 ],
 "f1": [
