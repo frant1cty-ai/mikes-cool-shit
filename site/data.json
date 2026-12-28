@@ -1,5 +1,5 @@
 {
-"built": "2026-12-28T01:02+00:00",
+"built": "2026-12-28T11:20+00:00",
 "season": 2026,
 "rec": "10-5",
 "seed": 6,
@@ -574,7 +574,7 @@
 "div": false,
 "tv": "",
 "orec": "6-9",
-"line": "Vikings favored by 4.5"
+"line": "Vikings favored by 3.5"
 },
 {
 "id": "2026_18_CHI_MIN",
@@ -762,17 +762,6 @@
 "dv": "NFC South"
 },
 {
-"t": "DAL",
-"name": "Cowboys",
-"rec": "5-9",
-"pf": 408,
-"pa": 417,
-"conf": "2-8",
-"div": "2-2",
-"st": "L3",
-"dv": "NFC East"
-},
-{
 "t": "NO",
 "name": "Saints",
 "rec": "5-10",
@@ -782,6 +771,17 @@
 "div": "1-3",
 "st": "W2",
 "dv": "NFC South"
+},
+{
+"t": "DAL",
+"name": "Cowboys",
+"rec": "5-10",
+"pf": 432,
+"pa": 447,
+"conf": "2-8",
+"div": "2-2",
+"st": "L4",
+"dv": "NFC East"
 },
 {
 "t": "ATL",
@@ -986,7 +986,7 @@
 {
 "l": "Interceptions",
 "v": 15.0,
-"r": 5
+"r": 6
 }
 ],
 "roster": [
@@ -2311,6 +2311,20 @@
 "checked": "2026-12-28",
 "vikings": [
 {
+"t": "Mailbag: Fans' Reactions to Vikings Loss Against Commanders; Next Opportunity to Clench Playoff Spot",
+"s": "",
+"o": "Vikings.com",
+"d": "2026-12-28",
+"u": "https://www.vikings.com/news/mailbag-loss-against-commanders-next-opportunity-to-clench-playoff-spot"
+},
+{
+"t": "NFC playoff picture: Where the Vikings rank in the standings after Saturday",
+"s": "The Minnesota Vikings couldn’t get it done against the Washington Commanders, but the Vikings are still on track for a postseason berth. It is looking more and more like…",
+"o": "Daily Norseman",
+"d": "2026-12-27",
+"u": "https://www.dailynorseman.com/minnesota-vikings-nfl-playoffs/103294/nfc-playoff-picture-vikings-rank-nfc-north-wild-card-standings-after-saturday"
+},
+{
 "t": "Week 16 Observations: Tiresome, but Predictable",
 "s": "The Minnesota Vikings suffered an embarrassing home loss to the Washington Commanders on Saturday night. Head coach Kevin O’Connell was booed off the field, and the Wilf…",
 "o": "Daily Norseman",
@@ -2337,23 +2351,30 @@
 "o": "Vikings.com",
 "d": "2026-12-27",
 "u": "https://www.vikings.com/news/defense-unable-to-pry-football-from-commanders-week-16"
-},
-{
-"t": "Vikings Week 16 Stock Market Report",
-"s": "The Minnesota Vikings lost to a 6-7-1 Washington Commanders team at home, eliminating themselves from contention for the division title and, after back-to-back losses at…",
-"o": "Daily Norseman",
-"d": "2026-12-27",
-"u": "https://www.dailynorseman.com/minnesota-vikings-analysis/103399/vikings-week-16-stock-market-report"
-},
-{
-"t": "Vikings vs. Commanders Week 16 Game Observations: Red Zone Turnovers Ruin Chances",
-"s": "",
-"o": "Vikings.com",
-"d": "2026-12-27",
-"u": "https://www.vikings.com/news/commanders-week-16-game-observations-red-zone-turnovers-ruin-chances"
 }
 ],
 "f1": [
+{
+"t": "The hidden reasons that affected Alpine's 2026 F1 season",
+"s": "\"The last walk of shame of the year!\" With those words, Pierre Gasly walked into the Formula 1 paddock at the Yas Marina Circuit in Abu Dhabi on Sunday morning. The…",
+"o": "Motorsport.com",
+"d": "2026-12-28",
+"u": "https://www.motorsport.com/f1/news/the-hidden-factors-that-affected-alpines-2026-f1-season/10885195/"
+},
+{
+"t": "The 'Hadjar effect' - untangling a bizarre first Red Bull season",
+"s": "Incredible qualifying performances. Puzzlingly painful races. How do you judge Isack Hadjar's first Red Bull F1 season?",
+"o": "The Race",
+"d": "2026-12-28",
+"u": "https://www.the-race.com/formula-1/the-hadjar-effect-untangling-a-bizarre-first-red-bull-season/"
+},
+{
+"t": "The three factors behind Red Bull's slow start to F1 2026",
+"s": "Max Verstappen will head into the 2027 Formula 1 season as the bookmakers’ favourite to clinch his fifth world title - but that was a very unrealistic scenario in only…",
+"o": "Motorsport.com",
+"d": "2026-12-28",
+"u": "https://www.motorsport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885159/"
+},
 {
 "t": "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids",
 "s": "Ask Lewis Hamilton why he is still suiting up after 20 Formula 1 seasons, and he points straight to passion. Ask Jody Scheckter why he walked away at 30, and you get the…",
@@ -2369,20 +2390,6 @@
 "u": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/"
 },
 {
-"t": "This is how close Max Verstappen really came to retiring from F1 in 2026",
-"s": "When Max Verstappen announced his contract extension at Zandvoort, he immediately revealed that he had been closer to walking away from Formula 1 than to switching…",
-"o": "Motorsport.com",
-"d": "2026-12-27",
-"u": "https://www.motorsport.com/f1/news/this-is-how-close-max-verstappen-came-to-retiring-from-f1-in-2026/10885130/"
-},
-{
-"t": "Guenther Steiner urges F1 fans to manage expectations for 2030 V8 sound",
-"s": "Formula 1 fans expecting the piercing shriek of the late 2000s to roar back in 2030 should dial down the nostalgia, according to Guenther Steiner. Appearing on The Red…",
-"o": "Motorsport.com",
-"d": "2026-12-27",
-"u": "https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315/"
-},
-{
 "t": "What's really behind Haas's multi-million dollar F1 problem",
 "s": "Haas had a big issue trusting its two F1 cars would behave the same. That was characterised as a parts inconsistency problem, but there was far more to it",
 "o": "The Race",
@@ -2395,13 +2402,6 @@
 "o": "The Race",
 "d": "2026-12-26",
 "u": "https://www.the-race.com/formula-1/why-alonsos-actually-f1-2026s-third-best-driver/"
-},
-{
-"t": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
-"s": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
-"o": "BBC Sport",
-"d": "2026-12-26",
-"u": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo"
 }
 ],
 "f1next": {
