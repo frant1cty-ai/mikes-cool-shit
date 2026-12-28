@@ -1,5 +1,5 @@
 {
-"built": "2026-12-28T11:20+00:00",
+"built": "2026-12-28T22:23+00:00",
 "season": 2026,
 "rec": "10-5",
 "seed": 6,
@@ -574,7 +574,7 @@
 "div": false,
 "tv": "",
 "orec": "6-9",
-"line": "Vikings favored by 3.5"
+"line": "Vikings favored by 4.5"
 },
 {
 "id": "2026_18_CHI_MIN",
@@ -2311,7 +2311,28 @@
 "checked": "2026-12-28",
 "vikings": [
 {
-"t": "Mailbag: Fans' Reactions to Vikings Loss Against Commanders; Next Opportunity to Clench Playoff Spot",
+"t": "Vikings Minnesota Social Justice Support Passes $10 Million, Including Surprise for Anthony Barr",
+"s": "",
+"o": "Vikings.com",
+"d": "2026-12-28",
+"u": "https://www.vikings.com/news/minnesota-social-justice-support-passes-10-million-anthony-barr-surprise"
+},
+{
+"t": "Kevin O'Connell Urges Vikings to 'Embrace the Hard' Parts in Quest for Postseason Berth",
+"s": "",
+"o": "Vikings.com",
+"d": "2026-12-28",
+"u": "https://www.vikings.com/news/kevin-oconnell-embrace-the-hard-parts-quest-for-postseason-berth"
+},
+{
+"t": "Vikes Views: Nincompoop of the Week – Washington Commanders at Minnesota Vikings",
+"s": "Another week and another disappointing performance. The Vikings took a 10-point lead with 8:10 left in the second quarter. The Commanders scored 17 unanswered points to…",
+"o": "Daily Norseman",
+"d": "2026-12-28",
+"u": "https://www.dailynorseman.com/minnesota-vikings-discussion-chat-message-board/103450/vikes-views-nincompoop-of-the-week-washington-commanders-at-minnesota-vikings"
+},
+{
+"t": "Mailbag: Fans' Reactions to Vikings Loss Against Commanders; Next Opportunity to Clinch Playoff Spot",
 "s": "",
 "o": "Vikings.com",
 "d": "2026-12-28",
@@ -2330,64 +2351,50 @@
 "o": "Daily Norseman",
 "d": "2026-12-27",
 "u": "https://www.dailynorseman.com/minnesota-vikings-analysis/103424/week-16-observations-tiresome-predictable-minnesota-vikings"
-},
-{
-"t": "Week 16 NFL Discussion",
-"s": "Well, if you don’t completely hate football after last night. . .and, honestly, nobody would blame you if you did. . .there’s still plenty of NFL action for you to watch…",
-"o": "Daily Norseman",
-"d": "2026-12-27",
-"u": "https://www.dailynorseman.com/minnesota-vikings-discussion-chat-message-board/103418/week-16-nfl-discussion"
-},
-{
-"t": "Vikings Offense Nears End Zone But Interception Seals Disappointing Loss",
-"s": "",
-"o": "Vikings.com",
-"d": "2026-12-27",
-"u": "https://www.vikings.com/news/offense-nears-end-zone-interception-seals-disappointing-loss"
-},
-{
-"t": "Vikings Defense Unable to Pry Football from Commanders",
-"s": "",
-"o": "Vikings.com",
-"d": "2026-12-27",
-"u": "https://www.vikings.com/news/defense-unable-to-pry-football-from-commanders-week-16"
 }
 ],
 "f1": [
 {
-"t": "The hidden reasons that affected Alpine's 2026 F1 season",
-"s": "\"The last walk of shame of the year!\" With those words, Pierre Gasly walked into the Formula 1 paddock at the Yas Marina Circuit in Abu Dhabi on Sunday morning. The…",
+"t": "Red Bull ties down two more key F1 figures after Max Verstappen and Laurent Mekies",
+"s": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent…",
 "o": "Motorsport.com",
 "d": "2026-12-28",
-"u": "https://www.motorsport.com/f1/news/the-hidden-factors-that-affected-alpines-2026-f1-season/10885195/"
+"u": "https://www.motorsport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885352/"
 },
 {
-"t": "The 'Hadjar effect' - untangling a bizarre first Red Bull season",
+"t": "Lewis Hamilton and Mission 44 says F1 lacks data to assess diversity efforts",
+"s": "Seven-time Formula 1 champion Lewis Hamilton has said there is \"much still to do\" to make the series more diverse, as his Mission 44 charity called on the championship…",
+"o": "Motorsport.com",
+"d": "2026-12-28",
+"u": "https://www.motorsport.com/f1/news/lewis-hamilton-and-mission-44-says-f1-lacks-data-to-assess-diversity-efforts/10885343/"
+},
+{
+"t": "Laurent Mekies credited with bringing calm and harmony to Red Bull",
+"s": "Red Bull team principal Laurent Mekies has been credited with bringing calm and “harmony” to the Milton Keynes outfit in his first full season in charge, according to…",
+"o": "Motorsport.com",
+"d": "2026-12-28",
+"u": "https://www.motorsport.com/f1/news/laurent-mekies-credited-with-bringing-calm-and-harmony-to-red-bull/10885334/"
+},
+{
+"t": "F1 2026 recap: Haas making steps forward despite turmoil",
+"s": "Depending on which way you want to analyse Haas' 2026 Formula 1 season, you could say that the team enjoyed a positive run or rather disappointed with its performances…",
+"o": "Motorsport.com",
+"d": "2026-12-28",
+"u": "https://www.motorsport.com/f1/news/f1-2026-recap-haas-making-steps-forward-despite-turmoil/10884366/"
+},
+{
+"t": "Horner in the running to be Ferrari team boss",
+"s": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+"o": "BBC Sport",
+"d": "2026-12-28",
+"u": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo"
+},
+{
+"t": "Untangling a bizarre first Red Bull season",
 "s": "Incredible qualifying performances. Puzzlingly painful races. How do you judge Isack Hadjar's first Red Bull F1 season?",
 "o": "The Race",
 "d": "2026-12-28",
 "u": "https://www.the-race.com/formula-1/the-hadjar-effect-untangling-a-bizarre-first-red-bull-season/"
-},
-{
-"t": "The three factors behind Red Bull's slow start to F1 2026",
-"s": "Max Verstappen will head into the 2027 Formula 1 season as the bookmakers’ favourite to clinch his fifth world title - but that was a very unrealistic scenario in only…",
-"o": "Motorsport.com",
-"d": "2026-12-28",
-"u": "https://www.motorsport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885159/"
-},
-{
-"t": "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids",
-"s": "Ask Lewis Hamilton why he is still suiting up after 20 Formula 1 seasons, and he points straight to passion. Ask Jody Scheckter why he walked away at 30, and you get the…",
-"o": "Motorsport.com",
-"d": "2026-12-27",
-"u": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/"
-},
-{
-"t": "F1 2026 recap: Audi’s solid if unspectacular debut season",
-"s": "Audi’s highly-anticipated Formula 1 debut was respectable if unspectacular, as the theme of the season went from new era to transition year. The German marque forced…",
-"o": "Motorsport.com",
-"d": "2026-12-27",
-"u": "https://www.motorsport.com/f1/news/f1-2026-recap-audis-solid-if-unspectacular-debut-season/10884475/"
 },
 {
 "t": "What's really behind Haas's multi-million dollar F1 problem",
@@ -2395,13 +2402,6 @@
 "o": "The Race",
 "d": "2026-12-27",
 "u": "https://www.the-race.com/formula-1/whats-really-behind-haass-multi-million-dollar-f1-problem/"
-},
-{
-"t": "Why Alonso's actually F1 2026's third-best driver",
-"s": "Among The Race's end-of-season F1 driver rankings submissions, one choice stood out. We asked Mark Hughes for his rationale for putting Fernando Alonso third",
-"o": "The Race",
-"d": "2026-12-26",
-"u": "https://www.the-race.com/formula-1/why-alonsos-actually-f1-2026s-third-best-driver/"
 }
 ],
 "f1next": {
