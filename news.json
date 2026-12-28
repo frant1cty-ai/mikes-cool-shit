@@ -1,6 +1,13 @@
 {
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "vikings": [
+  {
+   "t": "Week 16 Observations: Tiresome, but Predictable",
+   "s": "The Minnesota Vikings suffered an embarrassing home loss to the Washington Commanders on Saturday night. Head coach Kevin O’Connell was booed off the field, and the Wilf…",
+   "o": "Daily Norseman",
+   "d": "2026-12-27",
+   "u": "https://www.dailynorseman.com/minnesota-vikings-analysis/103424/week-16-observations-tiresome-predictable-minnesota-vikings"
+  },
   {
    "t": "Week 16 NFL Discussion",
    "s": "Well, if you don’t completely hate football after last night. . .and, honestly, nobody would blame you if you did. . .there’s still plenty of NFL action for you to watch…",
@@ -35,16 +42,16 @@
    "o": "Vikings.com",
    "d": "2026-12-27",
    "u": "https://www.vikings.com/news/commanders-week-16-game-observations-red-zone-turnovers-ruin-chances"
-  },
-  {
-   "t": "Another Embarrassing Prime Time Failure Costs Vikings NFC North Chances",
-   "s": "Once again, the Minnesota Vikings had an opportunity in prime time to wrap up a postseason berth and keep their fading chances of winning the NFC North alive. And, once…",
-   "o": "Daily Norseman",
-   "d": "2026-12-26",
-   "u": "https://www.dailynorseman.com/minnesota-vikings-scores-results/103397/washington-commanders-minnesota-vikings-final-score-game-recap"
   }
  ],
  "f1": [
+  {
+   "t": "Jody Scheckter questions Lewis Hamilton’s joy for racing - and explains why he skips F1 grids",
+   "s": "Ask Lewis Hamilton why he is still suiting up after 20 Formula 1 seasons, and he points straight to passion. Ask Jody Scheckter why he walked away at 30, and you get the…",
+   "o": "Motorsport.com",
+   "d": "2026-12-27",
+   "u": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/"
+  },
   {
    "t": "F1 2026 recap: Audi’s solid if unspectacular debut season",
    "s": "Audi’s highly-anticipated Formula 1 debut was respectable if unspectacular, as the theme of the season went from new era to transition year. The German marque forced…",
@@ -67,13 +74,6 @@
    "u": "https://www.motorsport.com/f1/news/f1s-2030-turbo-v8s-wont-sound-like-the-old-days-warns-guenther-steiner-manage-expectations/10884315/"
   },
   {
-   "t": "The one aspect of F1's rule change that hasn't been as bad as feared",
-   "s": "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock…",
-   "o": "Motorsport.com",
-   "d": "2026-12-27",
-   "u": "https://www.motorsport.com/f1/news/the-one-aspect-of-f1s-rule-change-that-hasnt-been-as-bad-as-feared/10885033/"
-  },
-  {
    "t": "What's really behind Haas's multi-million dollar F1 problem",
    "s": "Haas had a big issue trusting its two F1 cars would behave the same. That was characterised as a parts inconsistency problem, but there was far more to it",
    "o": "The Race",
@@ -81,18 +81,18 @@
    "u": "https://www.the-race.com/formula-1/whats-really-behind-haass-multi-million-dollar-f1-problem/"
   },
   {
-   "t": "Which three drivers surprised our readers by beating their team mates in 2026?",
-   "s": "RaceFans readers tipped which Formula 1 drivers would beat their team mates in 2026 - but they were surprised by results at three of the top teams.",
-   "o": "RaceFans",
-   "d": "2026-12-27",
-   "u": "https://www.racefans.net/2026/12/27/which-three-drivers-surprised-our-readers-by-beating-their-team-mates-in-2026/"
-  },
-  {
    "t": "Why Alonso's actually F1 2026's third-best driver",
    "s": "Among The Race's end-of-season F1 driver rankings submissions, one choice stood out. We asked Mark Hughes for his rationale for putting Fernando Alonso third",
    "o": "The Race",
    "d": "2026-12-26",
    "u": "https://www.the-race.com/formula-1/why-alonsos-actually-f1-2026s-third-best-driver/"
+  },
+  {
+   "t": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
+   "s": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
+   "o": "BBC Sport",
+   "d": "2026-12-26",
+   "u": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo"
   }
  ],
  "f1next": {
