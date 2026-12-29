@@ -1,5 +1,5 @@
 {
-"built": "2026-12-28T22:23+00:00",
+"built": "2026-12-29T06:59+00:00",
 "season": 2026,
 "rec": "10-5",
 "seed": 6,
@@ -240,7 +240,7 @@
 "where": "Ford Field",
 "div": true,
 "tv": "",
-"orec": "11-3",
+"orec": "12-3",
 "us": 15,
 "them": 19,
 "ot": false,
@@ -499,7 +499,7 @@
 "where": "U.S. Bank Stadium",
 "div": true,
 "tv": "",
-"orec": "11-3",
+"orec": "12-3",
 "us": 24,
 "them": 27,
 "ot": false,
@@ -608,12 +608,12 @@
 {
 "t": "DET",
 "name": "Lions",
-"rec": "11-3",
-"pf": 401,
-"pa": 319,
-"conf": "7-2",
+"rec": "12-3",
+"pf": 418,
+"pa": 329,
+"conf": "8-2",
 "div": "3-1",
-"st": "W3",
+"st": "W4",
 "dv": "NFC North"
 },
 {
@@ -663,17 +663,6 @@
 "dv": "NFC North"
 },
 {
-"t": "NYG",
-"name": "Giants",
-"rec": "8-5-1",
-"pf": 314,
-"pa": 328,
-"conf": "3-5-1",
-"div": "2-1-1",
-"st": "W1",
-"dv": "NFC East"
-},
-{
 "t": "CAR",
 "name": "Panthers",
 "rec": "9-6",
@@ -685,14 +674,25 @@
 "dv": "NFC South"
 },
 {
+"t": "NYG",
+"name": "Giants",
+"rec": "8-6-1",
+"pf": 324,
+"pa": 345,
+"conf": "3-6-1",
+"div": "2-1-1",
+"st": "L1",
+"dv": "NFC East"
+},
+{
 "t": "DET",
 "name": "Lions",
-"rec": "11-3",
-"pf": 401,
-"pa": 319,
-"conf": "7-2",
+"rec": "12-3",
+"pf": 418,
+"pa": 329,
+"conf": "8-2",
 "div": "3-1",
-"st": "W3",
+"st": "W4",
 "dv": "NFC North"
 },
 {
@@ -981,7 +981,7 @@
 {
 "l": "Sacks",
 "v": 52.0,
-"r": 1
+"r": 2
 },
 {
 "l": "Interceptions",
@@ -2308,8 +2308,15 @@
 ]
 },
 "news": {
-"checked": "2026-12-28",
+"checked": "2026-12-29",
 "vikings": [
+{
+"t": "Vikings vs. Jets odds: Opening lines for Week 17 matchup",
+"s": "When the NFL released its regular season schedule back in May, many fans of the Minnesota Vikings may have had the Week 17 game against the New York Jets at MetLife…",
+"o": "Daily Norseman",
+"d": "2026-12-28",
+"u": "https://www.dailynorseman.com/minnesota-vikings-odds/103297/vikings-vs-jets-odds-week-17-opening-lines-point-spread-total"
+},
 {
 "t": "Vikings Minnesota Social Justice Support Passes $10 Million, Including Surprise for Anthony Barr",
 "s": "",
@@ -2344,13 +2351,6 @@
 "o": "Daily Norseman",
 "d": "2026-12-27",
 "u": "https://www.dailynorseman.com/minnesota-vikings-nfl-playoffs/103294/nfc-playoff-picture-vikings-rank-nfc-north-wild-card-standings-after-saturday"
-},
-{
-"t": "Week 16 Observations: Tiresome, but Predictable",
-"s": "The Minnesota Vikings suffered an embarrassing home loss to the Washington Commanders on Saturday night. Head coach Kevin O’Connell was booed off the field, and the Wilf…",
-"o": "Daily Norseman",
-"d": "2026-12-27",
-"u": "https://www.dailynorseman.com/minnesota-vikings-analysis/103424/week-16-observations-tiresome-predictable-minnesota-vikings"
 }
 ],
 "f1": [
