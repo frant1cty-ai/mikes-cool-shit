@@ -1,5 +1,5 @@
 {
-"built": "2026-12-31T14:27+00:00",
+"built": "2026-12-31T21:22+00:00",
 "season": 2026,
 "rec": "10-5",
 "seed": 6,
@@ -574,7 +574,7 @@
 "div": false,
 "tv": "",
 "orec": "6-9",
-"line": "Vikings favored by 4.5"
+"line": "Vikings favored by 3.5"
 },
 {
 "id": "2026_18_CHI_MIN",
@@ -2388,49 +2388,63 @@
 "checked": "2026-12-31",
 "vikings": [
 {
-"t": "Vikes Views: Vikings’ Pass Rush vs Jets’ Beat-up OL",
-"s": "Stop me if this sounds familiar. Think back to the Lions game. The Minnesota Vikings’ defense is preparing to face another offensive line dealing with significant…",
-"o": "Daily Norseman",
-"d": "2026-12-31",
-"u": "https://www.dailynorseman.com/minnesota-vikings-discussion-chat-message-board/103494/vikes-views-vikings-pass-rush-vs-jets-beat-up-ol"
-},
-{
-"t": "5 Vikings Named to 2026 NFL Pro Bowl Roster",
+"t": "Updated Vikings Against Jets Injury Report for Week 17 of 2026",
 "s": "",
 "o": "Vikings.com",
 "d": "2026-12-31",
-"u": "https://www.vikings.com/news/2026-nfl-pro-bowl-roster-justin-jefferson-byron-murphy-jr"
-},
-{
-"t": "Vikings at Jets Coverage Map: Limited Viewing Area for Potential Playoff Clincher",
-"s": "For the first time since Week 13, the Minnesota Vikings are not playing in prime time, so we actually have to bring you a coverage map this week to show you where in the…",
-"o": "Daily Norseman",
-"d": "2026-12-30",
-"u": "https://www.dailynorseman.com/minnesota-vikings-game-information/103502/minnesota-vikings-new-york-jets-coverage-map"
-},
-{
-"t": "Initial Vikings Against Jets Injury Report for Week 17 of 2026",
-"s": "",
-"o": "Vikings.com",
-"d": "2026-12-30",
 "u": "https://www.vikings.com/news/jets-injury-report-week-17-2026-nfl-season"
 },
 {
-"t": "Kirk Cousins Emphasizes Self-Critique & Vikings Focus on Decisiveness",
-"s": "",
-"o": "Vikings.com",
-"d": "2026-12-30",
-"u": "https://www.vikings.com/news/kirk-cousins-self-critique-focus-on-decisiveness-week-17"
+"t": "Minnesota Vikings News and Links: Happy New Year: Let’s Pile On Kevin O’Connell!",
+"s": "Is There Selective Amnesia Around Kevin O’Connell? After back-to-back home losses to Detroit and Washington, capped off by loud boos at U.S. Bank Stadium, the noise…",
+"o": "Daily Norseman",
+"d": "2026-12-31",
+"u": "https://www.dailynorseman.com/minnesota-vikings-discussion-chat-message-board/103514/minnesota-vikings-news-and-links-happy-new-year-lets-pile-on-kevin-oconnell"
 },
 {
-"t": "Vikings Open Outside Linebacker Bo Richter's 21-Day Evaluation Window",
+"t": "NFL Expert Picks: Vikings Favored by Most Against Jets in Final Road Test of 2026",
 "s": "",
 "o": "Vikings.com",
-"d": "2026-12-30",
-"u": "https://www.vikings.com/news/outside-linebacker-bo-richter-21-day-evaluation-window-opened"
+"d": "2026-12-31",
+"u": "https://www.vikings.com/news/nfl-expert-picks-favored-against-jets-final-road-test-2026"
+},
+{
+"t": "Vikings Waive QB Carson Wentz",
+"s": "",
+"o": "Vikings.com",
+"d": "2026-12-31",
+"u": "https://www.vikings.com/news/carson-wentz-quarterback-waived-roster-move"
+},
+{
+"t": "Vikings Debriefing: Daily Norseman Week 16 Postgame Roundtable (A 17-10 loss to the Commanders)",
+"s": "Hello everyone, and welcome to the Week 16 Minnesota Vikings postgame roundtable here at Daily Norseman. The Vikes are coming off a demoralizing loss to the Commanders…",
+"o": "Daily Norseman",
+"d": "2026-12-31",
+"u": "https://www.dailynorseman.com/general/103509/vikings-debriefing-daily-norseman-week-16-postgame-roundtable-a-17-10-loss-to-the-commanders"
+},
+{
+"t": "Lunchbreak: Jalen Redmond Among NFL.com's 2026 Pro Bowl Snubs",
+"s": "",
+"o": "Vikings.com",
+"d": "2026-12-31",
+"u": "https://www.vikings.com/news/lunchbreak-jalen-redmond-nfl-com-2026-pro-bowl-snubs"
 }
 ],
 "f1": [
+{
+"t": "\"We are against time\": Why Cadillac had to stop thinking long term",
+"s": "Sergio Perez has warned that Cadillac cannot sacrifice immediate progress at the altar of its long-term ambitions in Formula 1. The US-owned team, a partnership between…",
+"o": "Motorsport.com",
+"d": "2026-12-31",
+"u": "https://www.motorsport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885761/"
+},
+{
+"t": "LEGO F1 wind tunnel set with an Audi car rumoured for 2027 release",
+"s": "LEGO may be about to add a wind tunnel to its growing Formula 1 range. LEGO news site Brick Fanatics reported that Buggyleaks had shared details of a LEGO City set…",
+"o": "Motorsport.com",
+"d": "2026-12-31",
+"u": "https://www.motorsport.com/f1/news/lego-f1-wind-tunnel-set-with-an-audi-car-rumoured-for-2027-release/10885752/"
+},
 {
 "t": "Max Verstappen reveals what stopped him from F1 exit in 2026",
 "s": "Four-time Formula 1 champion Max Verstappen has revealed that racing on the Nordschleife helped keep him in F1 during the opening months of 2026. Verstappen made the…",
@@ -2444,20 +2458,6 @@
 "o": "Motorsport.com",
 "d": "2026-12-31",
 "u": "https://www.motorsport.com/f1/news/f1-power-units-in-2026-the-striking-differences-between-manufacturers/10885711/"
-},
-{
-"t": "Isack Hadjar reveals the lucky charm that never leaves his pre-race routine",
-"s": "Red Bull Formula 1 driver Isack Hadjar never goes racing without a lucky charm he has owned since he was five, and it always has to sit in the same spot. The…",
-"o": "Motorsport.com",
-"d": "2026-12-31",
-"u": "https://www.motorsport.com/f1/news/isack-hadjar-reveals-the-lucky-charm-that-never-leaves-his-pre-race-routine/10885737/"
-},
-{
-"t": "LEGO’s new F1 collector’s pack puts the whole 2026 grid in one box",
-"s": "LEGO has announced a new Speed Champions F1 Collector’s Pack, which features every car and every driver from the 2026 Formula 1 grid. The LEGO Speed Champions F1…",
-"o": "Motorsport.com",
-"d": "2026-12-31",
-"u": "https://www.motorsport.com/f1/news/legos-new-f1-collectors-pack-puts-the-whole-2026-grid-in-one-box/10885734/"
 },
 {
 "t": "Eight things that went wrong with F1's 2026 rules",
