@@ -1,5 +1,5 @@
 {
-"built": "2026-12-31T21:22+00:00",
+"built": "2027-01-01T06:46+00:00",
 "season": 2026,
 "rec": "10-5",
 "seed": 6,
@@ -2385,8 +2385,29 @@
 ]
 },
 "news": {
-"checked": "2026-12-31",
+"checked": "2027-01-01",
 "vikings": [
+{
+"t": "Vikings Waive QB Carson Wentz",
+"s": "For the past few weeks, the Minnesota Vikings have been carrying four quarterbacks on the 53-man roster. They fixed that on Thursday afternoon. The team has waived…",
+"o": "Daily Norseman",
+"d": "2026-12-31",
+"u": "https://www.dailynorseman.com/minnesota-vikings-roster/103528/minnesota-vikings-waive-qb-carson-wentz"
+},
+{
+"t": "Minnesota Vikings at New York Jets: Second Injury Report",
+"s": "It’s Thursday, which means it’s time for the second injury report of the week for the Minnesota Vikings and the New York Jets as they prepare for their Sunday afternoon…",
+"o": "Daily Norseman",
+"d": "2026-12-31",
+"u": "https://www.dailynorseman.com/minnesota-vikings-injuries/103519/minnesota-vikings-new-york-jets-second-injury-report"
+},
+{
+"t": "Minnesota Vikings in the Power Rankings — Entering Week 17",
+"s": "Hello again, sports fans. We’re back with another weekly consensus power ranking for your Minnesota Vikings. The Vikings lost to the Commanders on Saturday night and now…",
+"o": "Daily Norseman",
+"d": "2026-12-31",
+"u": "https://www.dailynorseman.com/minnesota-vikings-power-rankings/103512/minnesota-vikings-in-the-power-rankings-entering-week-17"
+},
 {
 "t": "Updated Vikings Against Jets Injury Report for Week 17 of 2026",
 "s": "",
@@ -2407,27 +2428,6 @@
 "o": "Vikings.com",
 "d": "2026-12-31",
 "u": "https://www.vikings.com/news/nfl-expert-picks-favored-against-jets-final-road-test-2026"
-},
-{
-"t": "Vikings Waive QB Carson Wentz",
-"s": "",
-"o": "Vikings.com",
-"d": "2026-12-31",
-"u": "https://www.vikings.com/news/carson-wentz-quarterback-waived-roster-move"
-},
-{
-"t": "Vikings Debriefing: Daily Norseman Week 16 Postgame Roundtable (A 17-10 loss to the Commanders)",
-"s": "Hello everyone, and welcome to the Week 16 Minnesota Vikings postgame roundtable here at Daily Norseman. The Vikes are coming off a demoralizing loss to the Commanders…",
-"o": "Daily Norseman",
-"d": "2026-12-31",
-"u": "https://www.dailynorseman.com/general/103509/vikings-debriefing-daily-norseman-week-16-postgame-roundtable-a-17-10-loss-to-the-commanders"
-},
-{
-"t": "Lunchbreak: Jalen Redmond Among NFL.com's 2026 Pro Bowl Snubs",
-"s": "",
-"o": "Vikings.com",
-"d": "2026-12-31",
-"u": "https://www.vikings.com/news/lunchbreak-jalen-redmond-nfl-com-2026-pro-bowl-snubs"
 }
 ],
 "f1": [
