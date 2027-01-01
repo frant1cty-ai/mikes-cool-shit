@@ -1,5 +1,5 @@
 {
-"built": "2027-01-01T06:46+00:00",
+"built": "2027-01-01T17:21+00:00",
 "season": 2026,
 "rec": "10-5",
 "seed": 6,
@@ -1090,17 +1090,6 @@
 "exp": "14"
 },
 {
-"no": "11",
-"name": "Carson Wentz",
-"pos": "QB",
-"st": "Active",
-"ht": "77",
-"wt": "237",
-"born": "1992-12-30",
-"col": "North Dakota State",
-"exp": "10"
-},
-{
 "no": "12",
 "name": "Max Brosmer",
 "pos": "QB",
@@ -1903,30 +1892,9 @@
 "pr": "Did not practice"
 },
 {
-"name": "Ryan Van Demark",
-"pos": "T",
-"inj": "Knee",
-"st": "",
-"pr": "Did not practice"
-},
-{
-"name": "Jalen Redmond",
-"pos": "DT",
-"inj": "Shoulder",
-"st": "",
-"pr": "Did not practice"
-},
-{
-"name": "Zemaiah Vaughn",
-"pos": "CB",
-"inj": "Ankle",
-"st": "",
-"pr": "Did not practice"
-},
-{
-"name": "Caleb Banks",
-"pos": "DT",
-"inj": "Illness",
+"name": "Blake Brandel",
+"pos": "C",
+"inj": "Not injury related - personal matter",
 "st": "",
 "pr": "Did not practice"
 },
@@ -1938,8 +1906,36 @@
 "pr": "Limited in practice"
 },
 {
+"name": "Christian Darrisaw",
+"pos": "T",
+"inj": "Ankle",
+"st": "",
+"pr": "Limited in practice"
+},
+{
+"name": "Ryan Van Demark",
+"pos": "T",
+"inj": "Knee",
+"st": "",
+"pr": "Limited in practice"
+},
+{
+"name": "Jalen Redmond",
+"pos": "DT",
+"inj": "Shoulder",
+"st": "",
+"pr": "Limited in practice"
+},
+{
 "name": "Tyrion Ingram-Dawkins",
 "pos": "DT",
+"inj": "Ankle",
+"st": "",
+"pr": "Limited in practice"
+},
+{
+"name": "Zemaiah Vaughn",
+"pos": "CB",
 "inj": "Ankle",
 "st": "",
 "pr": "Limited in practice"
@@ -1969,6 +1965,13 @@
 "name": "Devin Culp",
 "pos": "TE",
 "inj": "Hand",
+"st": "",
+"pr": "Full practice"
+},
+{
+"name": "Caleb Banks",
+"pos": "DT",
+"inj": "Illness",
 "st": "",
 "pr": "Full practice"
 }
@@ -2388,6 +2391,20 @@
 "checked": "2027-01-01",
 "vikings": [
 {
+"t": "Can Kevin O’Connell Save His Job? Vikings Face a Defining Test",
+"s": "Can Kevin O’Connell save his Vikings job? The Jets game could change everything. On The Real Forno Show, Tyler Forness and producer Dave Stefano examine the Minnesota…",
+"o": "Daily Norseman",
+"d": "2027-01-01",
+"u": "https://www.dailynorseman.com/minnesota-vikings-podcasts/103538/can-kevin-oconnell-save-his-job-vikings-face-a-defining-test"
+},
+{
+"t": "Vikes Views: Who Ya Got? Minnesota Vikings at New York Jets",
+"s": "Happy New Year, everyone! The Minnesota Vikings are on the road to face the New York Jets. The teams couldn’t be coming off more different games. The Vikings had a…",
+"o": "Daily Norseman",
+"d": "2027-01-01",
+"u": "https://www.dailynorseman.com/minnesota-vikings-discussion-chat-message-board/103498/vikes-views-who-ya-got-minnesota-vikings-at-new-york-jets"
+},
+{
 "t": "Vikings Waive QB Carson Wentz",
 "s": "For the past few weeks, the Minnesota Vikings have been carrying four quarterbacks on the 53-man roster. They fixed that on Thursday afternoon. The team has waived…",
 "o": "Daily Norseman",
@@ -2414,50 +2431,50 @@
 "o": "Vikings.com",
 "d": "2026-12-31",
 "u": "https://www.vikings.com/news/jets-injury-report-week-17-2026-nfl-season"
-},
-{
-"t": "Minnesota Vikings News and Links: Happy New Year: Let’s Pile On Kevin O’Connell!",
-"s": "Is There Selective Amnesia Around Kevin O’Connell? After back-to-back home losses to Detroit and Washington, capped off by loud boos at U.S. Bank Stadium, the noise…",
-"o": "Daily Norseman",
-"d": "2026-12-31",
-"u": "https://www.dailynorseman.com/minnesota-vikings-discussion-chat-message-board/103514/minnesota-vikings-news-and-links-happy-new-year-lets-pile-on-kevin-oconnell"
-},
-{
-"t": "NFL Expert Picks: Vikings Favored by Most Against Jets in Final Road Test of 2026",
-"s": "",
-"o": "Vikings.com",
-"d": "2026-12-31",
-"u": "https://www.vikings.com/news/nfl-expert-picks-favored-against-jets-final-road-test-2026"
 }
 ],
 "f1": [
 {
-"t": "\"We are against time\": Why Cadillac had to stop thinking long term",
-"s": "Sergio Perez has warned that Cadillac cannot sacrifice immediate progress at the altar of its long-term ambitions in Formula 1. The US-owned team, a partnership between…",
+"t": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
+"s": "Formula 1's powertrain tweaks for 2027 will make a \"noticeable difference\" based on early driver feedback, says the FIA's single-seater director Nikolas Tombazis, who…",
 "o": "Motorsport.com",
-"d": "2026-12-31",
-"u": "https://www.motorsport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885761/"
+"d": "2027-01-01",
+"u": "https://www.motorsport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885888/"
 },
 {
-"t": "LEGO F1 wind tunnel set with an Audi car rumoured for 2027 release",
-"s": "LEGO may be about to add a wind tunnel to its growing Formula 1 range. LEGO news site Brick Fanatics reported that Buggyleaks had shared details of a LEGO City set…",
+"t": "F1 2027 regulations: The key rule changes explained",
+"s": "Following the introduction of a new generation of cars for the 2026 season, the FIA has revised the Formula 1 regulations for 2027 in numerous areas. The sporting and…",
 "o": "Motorsport.com",
-"d": "2026-12-31",
-"u": "https://www.motorsport.com/f1/news/lego-f1-wind-tunnel-set-with-an-audi-car-rumoured-for-2027-release/10885752/"
+"d": "2027-01-01",
+"u": "https://www.motorsport.com/f1/news/f1-2027-regulations-the-key-rule-changes-explained/10885876/"
 },
 {
-"t": "Max Verstappen reveals what stopped him from F1 exit in 2026",
-"s": "Four-time Formula 1 champion Max Verstappen has revealed that racing on the Nordschleife helped keep him in F1 during the opening months of 2026. Verstappen made the…",
+"t": "F1 2026 recap: Red Bull recovers from \"tough\" start to earn 2027 favourites tag",
+"s": "Red Bull knew it was in for a ride when star driver Max Verstappen delivered a scathing review of the 2026 Formula 1 regulations during pre-season testing. “To drive…",
 "o": "Motorsport.com",
-"d": "2026-12-31",
-"u": "https://www.motorsport.com/f1/news/max-verstappen-reveals-what-stopped-him-from-f1-exit-in-2026/10885739/"
+"d": "2027-01-01",
+"u": "https://www.motorsport.com/f1/news/f1-2026-recap-red-bull-recovers-from-tough-start-to-earn-2027-favourites-tag/10884391/"
 },
 {
-"t": "F1 power units in 2026: The striking differences between manufacturers",
-"s": "Only three drivers made it through the first season under Formula 1's new power unit regulations without exceeding their allocation of power unit components, as every…",
+"t": "The dream Max Verstappen shared with Dietrich Mateschitz and why he may never drive for Ferrari",
+"s": "While Max Verstappen seriously considered walking away from Formula 1 on several occasions during the opening months of 2026 – something he spoke openly about in an…",
 "o": "Motorsport.com",
-"d": "2026-12-31",
-"u": "https://www.motorsport.com/f1/news/f1-power-units-in-2026-the-striking-differences-between-manufacturers/10885711/"
+"d": "2027-01-01",
+"u": "https://www.motorsport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885790/"
+},
+{
+"t": "What’s new in Formula 1 for the 2027 season",
+"s": "The tracks are empty. The engines are silent. But the new season is not far away. Here's what to expect in the 2027 F1 season.",
+"o": "RaceFans",
+"d": "2027-01-01",
+"u": "https://www.racefans.net/2027/01/01/whats-new-in-formula-1-for-the-2027-season/"
+},
+{
+"t": "Six key questions ahead of F1 2027",
+"s": "A new Formula 1 season brings with it a host of key questions that will be answered over the next few months",
+"o": "The Race",
+"d": "2027-01-01",
+"u": "https://www.the-race.com/formula-1/six-key-questions-ahead-of-f1-2027/"
 },
 {
 "t": "Eight things that went wrong with F1's 2026 rules",
@@ -2465,20 +2482,6 @@
 "o": "The Race",
 "d": "2026-12-31",
 "u": "https://www.the-race.com/formula-1/eight-things-that-went-wrong-with-f1s-2026-rules/"
-},
-{
-"t": "RaceFans’ end-of-year Formula 1 Awards 2026",
-"s": "As we bid farewell to 2026, RaceFans names its award winners for Best Actor, Luckiest Marshal, Best Excuse for a Slow Lap and more.",
-"o": "RaceFans",
-"d": "2026-12-31",
-"u": "https://www.racefans.net/2026/12/31/racefans-end-of-year-formula-1-awards-2026/"
-},
-{
-"t": "Social Media: Boss of Alpine’s new title sponsor Gucci admits it ‘milks’ customers",
-"s": "Alpine's new title sponsor calls customers 'cows' that it 'milks'",
-"o": "RaceFans",
-"d": "2026-12-30",
-"u": "https://www.racefans.net/2026/12/30/social-media-boss-of-alpines-new-title-sponsor-gucci-admits-it-milks-customers/"
 }
 ],
 "f1next": {
