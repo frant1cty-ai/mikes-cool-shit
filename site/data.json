@@ -1,5 +1,5 @@
 {
-"built": "2027-01-02T06:01+00:00",
+"built": "2027-01-02T13:36+00:00",
 "season": 2026,
 "rec": "10-5",
 "seed": 6,
@@ -1888,64 +1888,57 @@
 "name": "Kyle Van Noy",
 "pos": "LB",
 "inj": "Hamstring",
-"st": "",
+"st": "Out",
 "pr": "Did not practice"
-},
-{
-"name": "Blake Brandel",
-"pos": "C",
-"inj": "Not injury related - personal matter",
-"st": "",
-"pr": "Did not practice"
-},
-{
-"name": "DeeJay Dallas",
-"pos": "RB",
-"inj": "Chest",
-"st": "",
-"pr": "Limited in practice"
 },
 {
 "name": "Christian Darrisaw",
 "pos": "T",
 "inj": "Ankle",
-"st": "",
-"pr": "Limited in practice"
+"st": "Questionable",
+"pr": "Did not practice"
+},
+{
+"name": "Joe Huber",
+"pos": "G",
+"inj": "Knee",
+"st": "Questionable",
+"pr": "Did not practice"
 },
 {
 "name": "Ryan Van Demark",
 "pos": "T",
 "inj": "Knee",
-"st": "",
-"pr": "Limited in practice"
-},
-{
-"name": "Jalen Redmond",
-"pos": "DT",
-"inj": "Shoulder",
-"st": "",
-"pr": "Limited in practice"
-},
-{
-"name": "Tyrion Ingram-Dawkins",
-"pos": "DT",
-"inj": "Ankle",
-"st": "",
+"st": "Questionable",
 "pr": "Limited in practice"
 },
 {
 "name": "Zemaiah Vaughn",
 "pos": "CB",
 "inj": "Ankle",
-"st": "",
+"st": "Questionable",
 "pr": "Limited in practice"
 },
 {
 "name": "Josh Oliver",
 "pos": "TE",
 "inj": "Biceps",
-"st": "",
+"st": "Questionable",
 "pr": "Full practice"
+},
+{
+"name": "Bo Richter",
+"pos": "LB",
+"inj": "Foot",
+"st": "Questionable",
+"pr": "Full practice"
+},
+{
+"name": "Harrison Smith",
+"pos": "S",
+"inj": "Not injury related - resting player",
+"st": "",
+"pr": "Limited in practice"
 },
 {
 "name": "James Pierre",
@@ -1955,9 +1948,23 @@
 "pr": "Full practice"
 },
 {
-"name": "Bo Richter",
-"pos": "LB",
-"inj": "Foot",
+"name": "Blake Brandel",
+"pos": "C",
+"inj": "Not injury related - personal matter",
+"st": "",
+"pr": "Full practice"
+},
+{
+"name": "DeeJay Dallas",
+"pos": "RB",
+"inj": "Chest",
+"st": "",
+"pr": "Full practice"
+},
+{
+"name": "Jalen Redmond",
+"pos": "DT",
+"inj": "Shoulder",
 "st": "",
 "pr": "Full practice"
 },
@@ -1965,6 +1972,13 @@
 "name": "Devin Culp",
 "pos": "TE",
 "inj": "Hand",
+"st": "",
+"pr": "Full practice"
+},
+{
+"name": "Tyrion Ingram-Dawkins",
+"pos": "DT",
+"inj": "Ankle",
 "st": "",
 "pr": "Full practice"
 },
@@ -2435,53 +2449,53 @@
 ],
 "f1": [
 {
+"t": "TAG Heuer celebrates 56 of F1’s 77 world titles with Heroes of Speed theme",
+"s": "TAG Heuer has opened 2027 with a new theme, Heroes of Speed while also making a rather large claim about its place in Formula 1 history. Of the 77 F1 world championships…",
+"o": "Motorsport.com",
+"d": "2027-01-02",
+"u": "https://www.motorsport.com/f1/news/tag-heuer-celebrates-56-of-f1s-77-world-titles-with-heroes-of-speed-theme/10885974/"
+},
+{
+"t": "Valtteri Bottas: Cadillac reliability failures cost me 50% of the season",
+"s": "Valtteri Bottas reckons that Cadillac's mechanical issues across its maiden Formula 1 season cost him about half of the year, as the Finn suffered with poor reliability…",
+"o": "Motorsport.com",
+"d": "2027-01-02",
+"u": "https://www.motorsport.com/f1/news/valtteri-bottas-cadillac-reliability-failures-cost-me-50-of-the-season-/10885969/"
+},
+{
+"t": "F1 2026 recap: Stronger Ferrari showing ends in classic Maranello maelstrom",
+"s": "Innovative but flawed, is one way of summing up Ferrari's 2026 Formula 1 season. The past campaign was a crucial one for the Scuderia to demonstrate tangible progress…",
+"o": "Motorsport.com",
+"d": "2027-01-02",
+"u": "https://www.motorsport.com/f1/news/f1-2026-recap-stronger-ferrari-showing-ends-in-classic-maranello-maelstrom/10885928/"
+},
+{
+"t": "How McLaren lost Lewis Hamilton",
+"s": "It felt improbable that Lewis Hamilton would win only one title with a McLaren team that had guided his career. Yet his Mercedes move may be F1's most inspired",
+"o": "The Race",
+"d": "2027-01-02",
+"u": "https://www.the-race.com/formula-1/how-mclaren-lost-lewis-hamilton/"
+},
+{
+"t": "Spotlight: Fresh strikes on Bahrain and Saudi Arabia as Iran war escalates",
+"s": "Bahrain and Saudi Arabia hit in major Iran war escalation",
+"o": "RaceFans",
+"d": "2027-01-02",
+"u": "https://www.racefans.net/2027/01/02/spotlight-fresh-strikes-on-bahrain-and-saudi-arabia-as-iran-war-escalates/"
+},
+{
+"t": "Building own power unit for 2030 is not an option for McLaren – Brown",
+"s": "McLaren won't emulate Red Bull by building its own power unit for the next set of regulations despite doubt over the future of its Mercedes supply.",
+"o": "RaceFans",
+"d": "2027-01-02",
+"u": "https://www.racefans.net/2027/01/02/building-own-power-unit-for-2030-is-not-an-option-for-mclaren-brown/"
+},
+{
 "t": "Ex-Ferrari academy boss recalls Jules Bianchi’s Charles Leclerc tip-off and 2017 F2 shootout",
 "s": "Before Charles Leclerc ever pulled on Ferrari red, Jules Bianchi made sure Maranello knew his name. Appearing on the Il Fienile podcast with host Luca Zaia, former…",
 "o": "Motorsport.com",
 "d": "2027-01-02",
 "u": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230/"
-},
-{
-"t": "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari",
-"s": "Sharing a Ferrari garage with a seven-time world champion was always going to test even the calmest partnership. After a bruising second season alongside Lewis Hamilton…",
-"o": "Motorsport.com",
-"d": "2027-01-02",
-"u": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/"
-},
-{
-"t": "How winning the F1 title early affected Kimi Antonelli's focus",
-"s": "Kimi Antonelli explained how wrapping up the Formula 1 world championship with four races to spare last season affected his concentration in the closing stages of the…",
-"o": "Motorsport.com",
-"d": "2027-01-01",
-"u": "https://www.motorsport.com/f1/news/how-winning-the-f1-title-early-affected-kimi-antonellis-focus/10885916/"
-},
-{
-"t": "Gabriel Bortoleto: Audi's debut F1 season was \"better than what everyone expected\"",
-"s": "Gabriel Bortoleto believes Audi's first season in Formula 1 was \"better than what everyone expected\", pointing out that the team could easily have found itself…",
-"o": "Motorsport.com",
-"d": "2027-01-01",
-"u": "https://www.motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892/"
-},
-{
-"t": "Six key questions ahead of F1 2027",
-"s": "A new Formula 1 season brings with it a host of key questions that will be answered over the next few months",
-"o": "The Race",
-"d": "2027-01-01",
-"u": "https://www.the-race.com/formula-1/six-key-questions-ahead-of-f1-2027/"
-},
-{
-"t": "Eight things that went wrong with F1's 2026 rules",
-"s": "Formula 1's current era of technical regulations has had a divisive first season - to put it mildly...",
-"o": "The Race",
-"d": "2026-12-31",
-"u": "https://www.the-race.com/formula-1/eight-things-that-went-wrong-with-f1s-2026-rules/"
-},
-{
-"t": "F1 driver salary 'allowance'? Ben Sulayem's next targets",
-"s": "FIA president addresses costs in F1, a 12th team and a reduced calendar",
-"o": "The Race",
-"d": "2026-12-30",
-"u": "https://www.the-race.com/formula-1/f1-driver-salary-allowance-ben-sulayems-next-targets/"
 }
 ],
 "f1next": {
