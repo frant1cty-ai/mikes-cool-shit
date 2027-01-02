@@ -1,6 +1,20 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "vikings": [
+  {
+   "t": "NFL predictions: Vikings Prop Bets Against the Jets",
+   "s": "We’re getting closer to game day for the Minnesota Vikings, which means that it’s once again time to take a look at some of the prop bets being offered by our friends at…",
+   "o": "Daily Norseman",
+   "d": "2027-01-02",
+   "u": "https://www.dailynorseman.com/minnesota-vikings-odds/103477/vikings-vs-jets-predictions-week-17-picks"
+  },
+  {
+   "t": "Minnesota Vikings at New York Jets: Final Injury Reports",
+   "s": "We’ve got the final injury reports of the week for both the Minnesota Vikings and the New York Jets going into this Sunday’s game at MetLife Stadium and. . .well, it’s…",
+   "o": "Daily Norseman",
+   "d": "2027-01-01",
+   "u": "https://www.dailynorseman.com/minnesota-vikings-injuries/103562/minnesota-vikings-new-york-jets-final-injury-reports"
+  },
   {
    "t": "Vikings at Jets Week 17 Game Preview",
    "s": "",
@@ -28,23 +42,23 @@
    "o": "Daily Norseman",
    "d": "2027-01-01",
    "u": "https://www.dailynorseman.com/minnesota-vikings-news/103537/week-17-preview-third-times-charm-minnesota-vikings-new-york-jets"
-  },
-  {
-   "t": "Can Kevin O’Connell Save His Job? Vikings Face a Defining Test",
-   "s": "Can Kevin O’Connell save his Vikings job? The Jets game could change everything. On The Real Forno Show, Tyler Forness and producer Dave Stefano examine the Minnesota…",
-   "o": "Daily Norseman",
-   "d": "2027-01-01",
-   "u": "https://www.dailynorseman.com/minnesota-vikings-podcasts/103538/can-kevin-oconnell-save-his-job-vikings-face-a-defining-test"
-  },
-  {
-   "t": "Vikes Views: Who Ya Got? Minnesota Vikings at New York Jets",
-   "s": "Happy New Year, everyone! The Minnesota Vikings are on the road to face the New York Jets. The teams couldn’t be coming off more different games. The Vikings had a…",
-   "o": "Daily Norseman",
-   "d": "2027-01-01",
-   "u": "https://www.dailynorseman.com/minnesota-vikings-discussion-chat-message-board/103498/vikes-views-who-ya-got-minnesota-vikings-at-new-york-jets"
   }
  ],
  "f1": [
+  {
+   "t": "Ex-Ferrari academy boss recalls Jules Bianchi’s Charles Leclerc tip-off and 2017 F2 shootout",
+   "s": "Before Charles Leclerc ever pulled on Ferrari red, Jules Bianchi made sure Maranello knew his name. Appearing on the Il Fienile podcast with host Luca Zaia, former…",
+   "o": "Motorsport.com",
+   "d": "2027-01-02",
+   "u": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-reveals-jules-bianchis-leclerc-tip-off-and-the-2017-f2-shootout/10885230/"
+  },
+  {
+   "t": "Charles Leclerc opens up on racing childhood inspiration Lewis Hamilton at Ferrari",
+   "s": "Sharing a Ferrari garage with a seven-time world champion was always going to test even the calmest partnership. After a bruising second season alongside Lewis Hamilton…",
+   "o": "Motorsport.com",
+   "d": "2027-01-02",
+   "u": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/"
+  },
   {
    "t": "How winning the F1 title early affected Kimi Antonelli's focus",
    "s": "Kimi Antonelli explained how wrapping up the Formula 1 world championship with four races to spare last season affected his concentration in the closing stages of the…",
@@ -60,27 +74,6 @@
    "u": "https://www.motorsport.com/f1/news/gabriel-bortoleto-audis-debut-f1-season-was-better-than-what-everyone-expected/10885892/"
   },
   {
-   "t": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
-   "s": "Formula 1's powertrain tweaks for 2027 will make a \"noticeable difference\" based on early driver feedback, says the FIA's single-seater director Nikolas Tombazis, who…",
-   "o": "Motorsport.com",
-   "d": "2027-01-01",
-   "u": "https://www.motorsport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885888/"
-  },
-  {
-   "t": "F1 2027 regulations: The key rule changes explained",
-   "s": "Following the introduction of a new generation of cars for the 2026 season, the FIA has revised the Formula 1 regulations for 2027 in numerous areas. The sporting and…",
-   "o": "Motorsport.com",
-   "d": "2027-01-01",
-   "u": "https://www.motorsport.com/f1/news/f1-2027-regulations-the-key-rule-changes-explained/10885876/"
-  },
-  {
-   "t": "What’s new in Formula 1 for the 2027 season",
-   "s": "The tracks are empty. The engines are silent. But the new season is not far away. Here's what to expect in the 2027 F1 season.",
-   "o": "RaceFans",
-   "d": "2027-01-01",
-   "u": "https://www.racefans.net/2027/01/01/whats-new-in-formula-1-for-the-2027-season/"
-  },
-  {
    "t": "Six key questions ahead of F1 2027",
    "s": "A new Formula 1 season brings with it a host of key questions that will be answered over the next few months",
    "o": "The Race",
@@ -93,6 +86,13 @@
    "o": "The Race",
    "d": "2026-12-31",
    "u": "https://www.the-race.com/formula-1/eight-things-that-went-wrong-with-f1s-2026-rules/"
+  },
+  {
+   "t": "F1 driver salary 'allowance'? Ben Sulayem's next targets",
+   "s": "FIA president addresses costs in F1, a 12th team and a reduced calendar",
+   "o": "The Race",
+   "d": "2026-12-30",
+   "u": "https://www.the-race.com/formula-1/f1-driver-salary-allowance-ben-sulayems-next-targets/"
   }
  ],
  "f1next": {
